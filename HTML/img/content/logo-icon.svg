@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 380" fill="none" aria-hidden="true">
+  <!-- Outer broken ring (matches OmniTech Link brand mark) -->
+  <path d="M 95 61.9 A 146 146 0 0 0 190 333.8" stroke="#2674B8" stroke-width="15" stroke-linecap="butt" />
+  <path d="M 140 46.2 A 146 146 0 0 1 235 318.1" stroke="#2674B8" stroke-width="15" stroke-linecap="butt" />
+  <!-- Left blue bar -->
+  <polygon points="129,13 129,254 79,304 79,63" fill="#2674B8" />
+  <!-- Center amber/gold bar -->
+  <polygon points="190,80 190,252 140,302 140,130" fill="#F9AA31" />
+  <!-- Right blue bar -->
+  <polygon points="251,76 251,317 201,367 201,126" fill="#2674B8" />
+</svg>

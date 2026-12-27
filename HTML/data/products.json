@@ -1,0 +1,690 @@
+{
+  "products": [
+    {
+      "id": "cctv",
+      "name": "CCTV System Solutions",
+      "info": "Our Products",
+      "image": "img/assets/sectionPortfolio/item-5.jpeg",
+      "imageWidth": 1890,
+      "imageHeight": 1260,
+      "layout": "horizontal-right",
+      "categories": [
+        {
+          "id": "accessories",
+          "name": "Accessories",
+          "image": "img/assets/products/cctv/img-1.jpeg",
+          "items": [
+            {
+              "id": "otl-k01",
+              "name": "OmniTechLink Network Keyboard",
+              "code": "OTL-K01",
+              "thumbnail": "img/assets/products/cctv/img-1.jpeg",
+              "images": [
+                "img/assets/items/cctv/network_keyboard/img_1.jpeg",
+                "img/assets/items/cctv/network_keyboard/img_2.jpeg",
+                "img/assets/items/cctv/network_keyboard/img_3.jpeg",
+                "img/assets/items/cctv/network_keyboard/img_4.jpeg"
+              ],
+              "description": "The Omnitechlink Network Keyboard is a versatile and user-friendly control device designed for seamless management of NVRs and PTZ cameras over a network. It features a 4-axis variable-speed joystick, an LCD display, and intuitive shortcut keys for PTZ, recording, playback, audio, and lighting operations. With a built-in web server and support for controlling up to 110 devices, it provides convenient operation, easy configuration, and reliable performance for centralized surveillance management."
+            }
+          ]
+        },
+        {
+          "id": "surveillance-cameras",
+          "name": "Surveillance-Cameras",
+          "image": "img/assets/products/cctv/img-2.jpeg",
+          "items": [
+            {
+              "id": "cctv-cam-1",
+              "name": "AI Motorized Bullet Network Camera",
+              "code": "OTL-C2964-R(T)F(I)PE (2MP) | OTL-C5364-F(I)PE (5MP) | OTL-C8164-F(I)PE (4K)",
+              "thumbnail": "img/assets/products/cctv/img-2.jpeg",
+              "images": [
+                "img/assets/items/cctv/surveillance-cameras/img_1.jpeg",
+                "img/assets/items/cctv/surveillance-cameras/img_2.jpeg",
+                "img/assets/items/cctv/surveillance-cameras/img_3.jpeg",
+                "img/assets/items/cctv/surveillance-cameras/img_4.jpeg"
+              ],
+              "description": "This advanced network camera combines NDAA compliance with powerful imaging and intelligent video technologies to deliver reliable, high-quality surveillance. Featuring 140dB Super WDR, Smart IR II, and advanced functions such as HLC and ROI, it ensures clear image capture in challenging lighting conditions. With support for up to 1TB external memory storage, an adjustable 3-axis mounting bracket, and Smart Stream technology, it offers flexible installation, efficient bandwidth usage, and optimized storage performance for a wide range of security applications."
+            },
+            {
+              "id": "cctv-cam-2",
+              "name": "Speed Dome Network Camera – AI 23X/30X/36X/42X",
+              "code": "OTL-C2941-X23R(T)PE (2MP) | OTL-C2941-X30R(T)PE (/W) (2MP) | OTL-C5341-X23PE (5MP) | OTL-C5341-X30PE (/W)(5MP)",
+              "thumbnail": "img/assets/products/cctv/img-2.jpeg",
+              "images": [
+                "img/assets/items/cctv/surveillance-cameras/img_5.jpeg",
+                "img/assets/items/cctv/surveillance-cameras/img_6.jpeg",
+                "img/assets/items/cctv/surveillance-cameras/img_7.jpeg",
+                "img/assets/items/cctv/surveillance-cameras/img_8.jpeg"
+              ],
+              "description": "This high-performance PTZ camera delivers exceptional surveillance capabilities with advanced imaging and intelligent motion-tracking technologies. Featuring 140dB Super WDR, 90fps high frame rate, and Starlight technology, it captures clear, detailed images even in challenging lighting conditions and during fast-moving scenes. With Smart IR II and an IR range of up to 300 meters, it ensures reliable night-time monitoring. Its intelligent PTZ motion detection, 300 preset positions, and OmniTechLink keyboard compatibility provide flexible and precise camera control, while Smart Stream technology optimizes bandwidth and storage efficiency for reliable, high-quality surveillance."
+            }
+          ]
+        },
+        {
+          "id": "video-recording-solutions",
+          "name": "Video-Recording-Solutions",
+          "image": "img/assets/products/cctv/img-3.jpeg",
+          "items": [
+            {
+              "id": "cctv-vrs-1",
+              "name": "Omnitechlink Enterprise NVR 1U Series",
+              "code": "OTL-NVR100-A | OTL-NVR201-A",
+              "thumbnail": "img/assets/products/cctv/img-3.jpeg",
+              "images": [
+                "img/assets/items/cctv/video_rec/img_1.jpeg",
+                "img/assets/articlePortfolioDetails/item_2-2.jpg"
+              ],
+              "description": "The Omnitechlink VMS Enterprise Server is a powerful and scalable video management solution designed for centralized security monitoring and reliable surveillance operations. Featuring a client/server architecture, expandable storage capacity of up to 40TB, and advanced redundancy technologies such as N+M Failover and load balancing, it ensures high data availability and system reliability. With multi-server integration, versatile connectivity, and compatibility with Omnitechlink and third-party network cameras and sensors, it provides flexible surveillance management. Its automatic power recovery, energy-efficient design, and 3-year appliance warranty make it a dependable solution for professional security applications."
+            },
+            {
+              "id": "cctv-vrs-2",
+              "name": "OmniTechLink Enterprise NVR 3U Series",
+              "code": "OTL-NVR1604-A | OTL-NVR1608-A",
+              "thumbnail": "img/assets/products/cctv/img-3.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-3.jpg",
+                "img/assets/articlePortfolioDetails/item_2-4.jpg"
+              ],
+              "description": "The Omnitechlink Storage Server provides a flexible and reliable storage solution for professional video surveillance systems. Supporting up to 16 hard drives of 20TB each, it offers substantial expandable storage capacity to meet growing data requirements. Its multi-server architecture enables centralized data management and high data availability, while automatic hardware-based power recovery ensures reliable operation and simplified maintenance. Fully compatible with Omnitechlink network cameras, sensors, and third-party IP cameras, it delivers a scalable storage solution for integrated security systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "name": "Network System Solutions",
+      "info": "Our Products",
+      "image": "img/assets/sectionPortfolio/item-2.jpeg",
+      "imageWidth": 916,
+      "imageHeight": 1374,
+      "layout": "vertical-left",
+      "categories": [
+        {
+          "id": "racks-cabinets",
+          "name": "Racks & Cabinets",
+          "image": "img/assets/products/network/img-1.jpeg",
+          "items": [
+            {
+              "id": "net-rack-1",
+              "name": "Integrated CCTV system Cabinet",
+              "code": "OTL26-IBWG-19",
+              "thumbnail": "img/assets/products/network/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-1.jpg",
+                "img/assets/articlePortfolioDetails/item_1-2.jpg"
+              ],
+              "description": "The Pro 19 Elite Wall-Mount Security Command Center is an all-in-one surveillance enclosure designed to combine professional aesthetics, secure equipment housing, and efficient system management. Featuring an integrated 19-inch monitor, heavy-duty steel construction, and dual-lock protection, it provides a clean and organized solution for security installations. Its spacious internal design ensures concealed cable management, while the dual-fan cooling system and passive ventilation maintain optimal operating conditions. With convenient screen controls, modular DIN-rail power distribution, and a robust wall-mount design, the Pro 19 Elite delivers a reliable, space-saving, and professional surveillance workstation ideal for offices, reception areas, and security control environments."
+            },
+            {
+              "id": "net-rack-2",
+              "name": "OmniTech Link Smart Locker System with Integrated Access Control",
+              "code": "OTL26-IBFS-1935H-SL",
+              "thumbnail": "img/assets/products/network/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-2.jpg",
+                "img/assets/articlePortfolioDetails/item_1-3.jpg"
+              ],
+              "description": "The OmniTech Link Smart Locker System with Integrated Access Control is an advanced electronic storage solution designed to provide secure, controlled, and traceable access to valuable assets and equipment. Combining intelligent locker hardware with a programmable access control platform, it enables centralized management and authorized user access, enhancing security and operational efficiency. Built with durable sheet metal construction and a floor-standing design, it is suitable for professional environments such as data centers, telecommunications rooms, and control rooms, offering a reliable and organized approach to secure asset storage and management."
+            },
+            {
+              "id": "net-rack-3",
+              "name": "OmniTechLink Heavy-duty floor standing rack cabinet",
+              "code": "OTL26-IBO-200H",
+              "thumbnail": "img/assets/products/network/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-3.jpg",
+                "img/assets/articlePortfolioDetails/item_1-4.jpg"
+              ],
+              "description": "The OmniTech Link Heavy-Duty Floor-Standing Rack Cabinet is a robust equipment housing solution designed for telecom, networking, and low-current system installations. Manufactured from durable sheet metal with high precision and standard engineering tolerances, it provides reliable protection and organized accommodation for critical equipment. Featuring a spacious 2000 × 1000 × 600 mm design, it is ideal for data centers, telecommunications rooms, and control rooms, ensuring efficient equipment arrangement and dependable performance in professional environments."
+            },
+            {
+              "id": "net-rack-4",
+              "name": "OmniTechLink-Cable organizer",
+              "code": "OTL26-IBCO-1U-19",
+              "thumbnail": "img/assets/products/network/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-4.jpg",
+                "img/assets/articlePortfolioDetails/item_1-5.jpg"
+              ],
+              "description": "The OmniTech Link Cable Organizer is a practical cable management solution designed to ensure structured, secure, and efficient routing of power and data cables within network racks and cabinets. Featuring a durable construction, smooth cable-protective edges, and flexible horizontal or vertical mounting options, it helps maintain organized installations while improving airflow and simplifying maintenance. Compatible with standard 19-inch racks, it supports multiple height and depth configurations, with optional cable retention features. Designed for professional structured cabling environments, it helps reduce cable stress, prevent damage, and maintain a clean, organized infrastructure."
+            },
+            {
+              "id": "net-rack-5",
+              "name": "OTL-RWD1277 – 12U-19″ W Rack",
+              "code": "OTL-RWD1277",
+              "thumbnail": "img/assets/products/network/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-1.jpg",
+                "img/assets/articlePortfolioDetails/item_2-2.jpg"
+              ],
+              "description": "The OmniTech Link 12U 19-Inch Wall-Mounted Rack Cabinet is a compact and durable equipment housing solution designed for organizing and protecting CCTV, access control, intrusion alarm, LAN, RTV, and other network systems. Featuring a double-section design, fully assembled construction, and a 5mm toughened glass front door, it provides convenient equipment access while maintaining a professional appearance. Built with robust cold-rolled steel panels and supporting a static load of up to 70 kg, it ensures reliable equipment protection. The integrated temperature and humidity controller helps monitor internal environmental conditions, making it ideal for small businesses, offices, and residential installations."
+            },
+            {
+              "id": "net-rack-6",
+              "name": "OTL-RWD966 – 9U-19″ W Rack",
+              "code": "OTL-RWD966",
+              "thumbnail": "img/assets/products/network/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-3.jpg",
+                "img/assets/articlePortfolioDetails/item_2-4.jpg"
+              ],
+              "description": "The OmniTech Link 9U 19-Inch Wall-Mounted Rack Cabinet is a compact and reliable equipment housing solution designed for organizing and protecting CCTV, access control, intrusion alarm, LAN, RTV, and other network systems. Featuring a double-section design and fully assembled construction, it provides convenient installation and easy equipment access. Built with durable cold-rolled steel panels, 1.5mm mounting rails, and a 5mm toughened glass front door, it ensures dependable mechanical protection and a professional appearance. The integrated temperature and humidity controller helps monitor internal environmental conditions, making it suitable for small businesses, offices, and residential installations."
+            }
+          ]
+        },
+        {
+          "id": "switches",
+          "name": "Switches",
+          "image": "img/assets/products/network/img-2.jpeg",
+          "items": [
+            {
+              "id": "net-switch-1",
+              "name": "10-port Gigabit Industrial PoE Switch",
+              "code": "OTLS10P",
+              "thumbnail": "img/assets/products/network/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-4.jpg",
+                "img/assets/articlePortfolioDetails/item_2-5.jpg"
+              ],
+              "description": "The OTLS10P Gigabit Industrial PoE Switch is a reliable, unmanaged network switch designed for industrial environments requiring high-speed connectivity and efficient PoE power distribution. Featuring 10 Gigabit RJ45 ports, including 8 IEEE 802.3af/at PoE ports delivering up to 30W per port, it automatically detects compatible PoE devices and supplies power safely to IP cameras, wireless access points, industrial sensors, and other network equipment. With non-blocking wire-speed forwarding, PoE port prioritization, plug-and-play operation, and clear LED status indicators, it ensures simple and dependable network management. Its low-power design and durable aluminum alloy housing provide excellent heat dissipation and stable performance, making it suitable for intelligent transportation, railways, power, mining, petroleum, shipping, metallurgy, and renewable energy applications."
+            },
+            {
+              "id": "net-switch-2",
+              "name": "6-port Gigabit Industrial PoE Switch",
+              "code": "OTLS6P",
+              "thumbnail": "img/assets/products/network/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_3-1.jpg",
+                "img/assets/articlePortfolioDetails/item_3-2.jpg"
+              ],
+              "description": "The OTLS6P Gigabit Industrial PoE Switch is a compact and reliable networking solution designed for industrial environments requiring high-speed connectivity and efficient PoE power distribution. Featuring 6 Gigabit RJ45 ports, including 4 IEEE 802.3af/at PoE ports delivering up to 30W per port, it automatically detects compatible PoE devices and safely supplies power to wireless access points, IP cameras, industrial sensors, and other network equipment. With non-blocking wire-speed forwarding, PoE port prioritization, and plug-and-play unmanaged operation, it ensures simple installation and dependable network performance. Its low-power design, clear LED status indicators, and durable aluminum alloy housing provide excellent heat dissipation and stable operation, making it ideal for intelligent transportation, rail transit, power, mining, petroleum, maritime, metallurgy, construction, and renewable energy applications."
+            },
+            {
+              "id": "net-switch-3",
+              "name": "Economical 120W rail-mounted power supply",
+              "code": "OTL-26-E-W-120-48",
+              "thumbnail": "img/assets/products/network/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_3-3.jpg",
+                "img/assets/articlePortfolioDetails/item_3-4.jpg"
+              ],
+              "description": "The OTL-26-E-W-120-48 120W DIN Rail Power Supply is an economical and reliable power solution designed for industrial control applications. Compliant with German industrial standards, it supports full-range AC input from 90–264VAC and is compatible with TS-35/7.5 and TS-35/15 DIN rails for easy installation. Its durable metal casing provides enhanced heat dissipation, while its efficiency of over 90% at 220V ensures energy-efficient operation. Designed to operate in air-circulated environments with temperatures ranging from -40°C to 70°C, it features constant-current overload protection and comprehensive safety protections. Suitable for inductive and capacitive loads, it delivers stable and dependable power for industrial equipment and control systems."
+            },
+            {
+              "id": "net-switch-4",
+              "name": "Economical 60W rail-mounted power supply",
+              "code": "OTL-26-E-W-60-48",
+              "thumbnail": "img/assets/products/network/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_3-3.jpg",
+                "img/assets/articlePortfolioDetails/item_3-4.jpg"
+              ],
+              "description": "The OTL-26-E-W-60-48 60W DIN Rail Power Supply is a compact and cost-effective power solution designed for industrial control applications. Compliant with German industrial standards and EN61000-3-2 requirements, it supports a wide AC input range of 90–264VAC and is compatible with TS-35/7.5 and TS-35/15 DIN rails for easy installation. Its flame-retardant plastic housing features multiple ventilation openings for natural air convection, ensuring efficient heat dissipation and reliable operation. With 88% conversion efficiency and an operating temperature range of -40°C to +70°C, it delivers dependable performance in demanding environments. Built-in short-circuit, overcurrent, and overvoltage protection ensures safe operation, while its support for inductive and capacitive loads makes it suitable for a wide range of industrial equipment and control systems."
+            }
+          ]
+        },
+        {
+          "id": "towers",
+          "name": "Towers",
+          "image": "img/assets/products/network/img-3.jpeg",
+          "items": [
+            {
+              "id": "net-tower-1",
+              "name": "ACT MODULAR TOWERS – OTL27-PIT14",
+              "code": "OTL27-PIT14",
+              "thumbnail": "img/assets/products/network/img-3.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-1.jpg",
+                "img/assets/articlePortfolioDetails/item_4-2.jpg"
+              ],
+              "description": "The OmniTechLink (OTL) Camera Towers provide a cost-effective and robust mounting solution for CCTV cameras, lighting systems, and security equipment. Available in fixed-height models ranging from 4.5m to 12m and tilt-down models from 4.5m to 14m, these towers offer excellent structural rigidity and reliable performance in exposed locations with high wind loads. Designed to accommodate medium-to-heavy camera installations, dual lighting, and CCTV systems, they are also suitable for applications where enhanced stability is essential. With a versatile range of mounting options, OTL Camera Towers are ideal for industrial and commercial premises, perimeter surveillance, utility sites, car parks, petrochemical facilities, secured compounds, and military or high-security installations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smart-solutions",
+      "name": "smart Solutions",
+      "info": "Our Products",
+      "image": "img/assets/sectionPortfolio/item-3.jpeg",
+      "imageWidth": 916,
+      "imageHeight": 1374,
+      "layout": "vertical-right",
+      "items": [
+        {
+          "id": "otl25-esd100-5g",
+          "name": "Integrated Solar 5G PoE Wireless Router",
+          "slideTitle": "Integrated Solar 5G PoE Wireless Router",
+          "code": "OTL25-ESD100-5G",
+          "thumbnail": "img/assets/products/smart-solution/img-1.jpeg",
+          "images": [
+            "img/assets/articlePortfolioDetails/item_4-1.jpg",
+            "img/assets/articlePortfolioDetails/item_4-2.jpg"
+          ],
+          "description": "The OTL25-ESD100-5G Integrated 5G/4G Solar-Powered Network System is an industrial-grade, all-in-one connectivity solution designed for reliable operation in remote and off-grid environments. Combining a high-speed 5G/4G cellular router, PoE switch, and solar power system, it provides continuous network connectivity and power for connected devices, supporting 24-hour daily operation. It features dual external SIM card slots with load balancing and failover capabilities, Wi-Fi 6 (AX3000) for high-speed wireless connectivity, and four Gigabit RJ45 LAN/PoE ports with Auto MDI/MDIX support. Housed in a durable IP56-rated enclosure, it offers protection against dust and water, while its built-in hardware watchdog automatically restarts the system in case of failure, ensuring enhanced reliability for remote surveillance, industrial networking, and other outdoor applications."
+        },
+        {
+          "id": "otl27-sci",
+          "name": "Seaport AI Video Analytics",
+          "slideTitle": "Seaport AI Video Analytics",
+          "code": "OTL27-SCI",
+          "thumbnail": "img/assets/products/smart-solution/img-2.jpeg",
+          "images": [
+            "img/assets/articlePortfolioDetails/item_4-2.jpg",
+            "img/assets/articlePortfolioDetails/item_4-3.jpg"
+          ],
+          "description": "The OmniTechLink (OTL) AI Vision Engine transforms standard IP surveillance cameras into intelligent monitoring points, enabling automated analysis and enhanced operational visibility across ports and sea terminals. Designed for a proposed pilot deployment using 3–4 cameras, the solution supports vessel movement monitoring at sea terminals, container handling analytics in loading and unloading areas, and automated truck monitoring at entry and exit gates. It also enables license plate recognition and container OCR for accurate vehicle and container identification. By combining AI-powered video analytics with existing IP camera infrastructure, the solution helps improve port operations, strengthen security, and enhance the efficiency of cargo and vehicle management."
+        },
+        {
+          "id": "otl27-ess100",
+          "name": "Solar System Station",
+          "slideTitle": "Solar System Station",
+          "code": "OTL27-ESS100",
+          "thumbnail": "img/assets/products/smart-solution/img-3.jpeg",
+          "images": [
+            "img/assets/articlePortfolioDetails/item_4-3.jpg",
+            "img/assets/articlePortfolioDetails/item_4-4.jpg"
+          ],
+          "description": "The OmniTechLink Integrated Off-Grid Solar Power Platform is a compact, pole-mounted energy solution designed to provide reliable, autonomous power for wireless communication and remote monitoring equipment in locations without access to a stable electricity grid. Featuring a 4-meter hot-dip galvanized steel pole and a 500Wp solar PV array, it combines solar power generation, battery storage, power conditioning, and protection within an integrated outdoor platform. The system incorporates a 12.8V, 200Ah LiFePO₄ battery with 2.56kWh nominal storage capacity, delivering both 12V DC battery power and 220V AC inverter output. Designed for dependable off-grid operation, it is ideal for remote industrial and commercial sites, wireless connectivity, CCTV surveillance, IoT deployments, and monitoring applications."
+        }
+      ]
+    },
+    {
+      "id": "lrss",
+      "name": "Long-Range Surveillance Solution (LRSS)",
+      "info": "Our Products",
+      "image": "img/assets/sectionPortfolio/item-4.jpeg",
+      "imageWidth": 1890,
+      "imageHeight": 1260,
+      "layout": "horizontal-left",
+      "categories": [
+        {
+          "id": "cooled-thermal-products",
+          "name": "Cooled Thermal Products",
+          "image": "img/assets/products/lrss/img-1.jpeg",
+          "items": [
+            {
+              "id": "lrss-ctp-1",
+              "name": "MOTORIZED ZOOM LENS (MWIR | 30-500 mm)",
+              "code": "MWIR | 30-500 mm",
+              "thumbnail": "img/assets/products/lrss/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-1.jpg",
+                "img/assets/articlePortfolioDetails/item_1-2.jpg"
+              ],
+              "description": "The Long-Range Thermal Imaging Optical System is designed for precision thermal surveillance and long-distance monitoring across a wide range of operating conditions. Featuring a 30–500 mm focal length, F/4 aperture, and a 640 × 512 detector array, it operates within the 3.7–4.8 μm spectral range to deliver detailed thermal imaging. Its dual field-of-view configuration provides an 18.1° × 14.5° wide field of view (WFOV) for broad-area monitoring and a 1.1° × 0.88° narrow field of view (NFOV) for focused observation. With a depth of field extending from 27 m to infinity, DLC protective coating on the first lens, and anti-reflective coatings on internal lenses, it offers reliable optical performance, reduced distortion, and enhanced durability for demanding surveillance applications."
+            },
+            {
+              "id": "lrss-ctp-2",
+              "name": "MWIR ZOOM LENS (10-300 mm)",
+              "code": "OTL – 1030",
+              "thumbnail": "img/assets/products/lrss/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-2.jpg",
+                "img/assets/articlePortfolioDetails/item_1-3.jpg"
+              ],
+              "description": "The OTL-1030 Mid-Wave Infrared (MWIR) Continuous Zoom Lens is an advanced thermal imaging optical solution featuring a 10–300 mm focal length range for flexible wide-area monitoring and long-range observation. Its continuous zoom capability enables smooth adjustment between viewing distances, while motorized focus provides convenient and precise focusing control. Designed for integration into thermal imaging and infrared surveillance systems, it supports versatile monitoring applications requiring reliable optical performance across varying observation ranges."
+            },
+            {
+              "id": "lrss-ctp-3",
+              "name": "MWIR ZOOM LENS (15-300 mm)",
+              "code": "OTL- 1520",
+              "thumbnail": "img/assets/products/lrss/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-3.jpg",
+                "img/assets/articlePortfolioDetails/item_1-4.jpg"
+              ],
+              "description": "The Mid-Wave Infrared (MWIR) Continuous Zoom Lens is a high-performance thermal imaging optical solution designed for flexible surveillance and long-range observation. Featuring a 15–300 mm focal-length range, continuous zoom, and motorized focusing, it provides smooth magnification adjustment and precise focus control. Operating within the 3–5 μm spectral range with an F/4 aperture, it supports a 640 × 512 detector array with a 15 μm pixel size. Its wide field of view of 51.28° × 42.01° enables broad-area monitoring, while its narrow field of view of 1.83° × 1.47° supports detailed observation of distant targets, making it suitable for advanced thermal surveillance, security, and industrial monitoring applications."
+            },
+            {
+              "id": "lrss-ctp-4",
+              "name": "MWIR ZOOM LENS (32-660 mm)",
+              "code": "OTL- 3220",
+              "thumbnail": "img/assets/products/lrss/img-1.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_1-4.jpg",
+                "img/assets/articlePortfolioDetails/item_1-5.jpg"
+              ],
+              "description": "The MWIR Continuous Zoom Lens (32–660 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance and precision observation. Featuring a wide 32–660 mm focal-length range with continuous zoom and motorized focusing, it enables flexible magnification and accurate focus adjustment. Operating within the 3–5 μm spectral range with an F/4 aperture, it is compatible with a 640 × 512 detector array featuring a 15 μm pixel size. Its 17.06° × 13.69° field of view supports effective target observation and monitoring, making it suitable for advanced thermal surveillance, border security, and industrial monitoring applications."
+            }
+          ]
+        },
+        {
+          "id": "laser-range-finders",
+          "name": "Laser Range finders",
+          "image": "img/assets/products/lrss/img-2.jpeg",
+          "items": [
+            {
+              "id": "lrss-lrf-1",
+              "name": "Laser Range Finder Module (OTL-ELRF J40)",
+              "code": "OTL-ELRF J40",
+              "thumbnail": "img/assets/products/lrss/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-1.jpg",
+                "img/assets/articlePortfolioDetails/item_2-2.jpg"
+              ],
+              "description": "The OTL-ELRF J40 Laser Rangefinder Module is a compact, lightweight laser ranging solution developed around a 1535 nm erbium laser. Utilizing single-pulse Time-of-Flight (TOF) technology, it provides a specified maximum measurement range of 10 km or more, with actual performance depending on target characteristics and atmospheric conditions. The module integrates the laser source, transmitting and receiving optical systems, and control circuitry into a single unit, with RS422 serial communication for seamless host-system integration. Designed for stable performance, high impact resistance, and Class 1 eye-safe operation, it is suitable for integration into handheld, vehicle-mounted, and pod-based electro-optical systems."
+            },
+            {
+              "id": "lrss-lrf-2",
+              "name": "Laser Range Finder Module (OTL-ELRF O52)",
+              "code": "OTL-ELRF O52",
+              "thumbnail": "img/assets/products/lrss/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-2.jpg",
+                "img/assets/articlePortfolioDetails/item_2-3.jpg"
+              ],
+              "description": "The OTL-ELRF O52 Laser Rangefinder Module is a compact, lightweight, and high-performance laser ranging solution designed for long-distance measurement applications. Based on a 1535 nm erbium-glass laser, it utilizes single-pulse Time-of-Flight (TOF) technology to achieve a specified maximum measuring range of 15 km or more, depending on target characteristics and atmospheric conditions. The integrated design combines the laser source, transmitting and receiving optical systems, and control circuitry, with an RS422 serial interface for reliable communication with host systems. Supplied with host test software and a communication protocol to support secondary development, it offers stable performance, high impact resistance, and Class 1 eye-safe operation, making it suitable for integration into advanced electro-optical systems."
+            },
+            {
+              "id": "lrss-lrf-3",
+              "name": "Laser Range Finder Module (OTL-LSP LRS 1010A)",
+              "code": "OTL-LSP LRS 1010A",
+              "thumbnail": "img/assets/products/lrss/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-3.jpg",
+                "img/assets/articlePortfolioDetails/item_2-4.jpg"
+              ],
+              "description": "The OTL-LSP LRS 1010A Laser Ranging Module is an eye-safe laser distance measurement solution designed for integration into advanced electro-optical systems. It accurately detects target distances and transmits measurement data to host computers through a serial communication interface. Its integrated design combines a laser source, transmitting and receiving optical systems, and control circuitry. Supporting single and continuous ranging, range strobe, front and rear target indication, and self-inspection functions, it provides versatile measurement capabilities and reliable system operation. Under specified visibility and target reflectance conditions, it achieves a vehicle ranging distance of 10 km or more, making it suitable for surveillance, target detection, and other photoelectric applications."
+            },
+            {
+              "id": "lrss-lrf-4",
+              "name": "Laser Range Finder Module (OTL-LSP LRS 1040F)",
+              "code": "OTL-LSP LRS 1040F",
+              "thumbnail": "img/assets/products/lrss/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-4.jpg",
+                "img/assets/articlePortfolioDetails/item_2-5.jpg"
+              ],
+              "description": "The OTL-LSP LRS 1040F Laser Rangefinder Module is a compact, lightweight, and high-performance laser ranging solution designed for integration into advanced electro-optical systems. Based on a self-developed 1535 nm erbium laser, it utilizes single-pulse Time-of-Flight (TOF) technology to provide a maximum measurement range of 10 km or more. Its integrated design combines the laser source, transmitting and receiving optical systems, and control circuitry, with an RS422 serial interface for reliable communication with host systems. Supplied with test software and communication protocols to support secondary development, it offers stable performance, high impact resistance, and Class 1 eye-safe operation. With target-dependent ranging capabilities of up to 12 km for large targets, 10 km for vehicles, and 5 km for personnel under specified conditions, it is suitable for handheld, vehicle-mounted, and pod-based electro-optical equipment."
+            },
+            {
+              "id": "lrss-lrf-5",
+              "name": "Laser Rangefinder (OTL – JDIIV7)",
+              "code": "OTL – JDIIV7",
+              "thumbnail": "img/assets/products/lrss/img-2.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_2-5.jpg",
+                "img/assets/articlePortfolioDetails/item_2-1.jpg"
+              ],
+              "description": "The OTL-JDIIV7 Laser Rangefinder is a high-performance laser ranging component designed for integration into advanced photoelectric reconnaissance and surveillance systems. Operating at a 1535 nm wavelength, it provides long-range target distance measurement with a maximum range of 30 km or more and a minimum measurement range of 100 m or less. Its integrated architecture combines a laser source, transmitting and receiving optical antennas, signal acquisition and processing system, control unit, and interface circuit. Delivering measurement accuracy better than 2 m, an accuracy rate of 98% or higher, and an operating frequency of up to 5 Hz, it provides reliable distance data for target monitoring and surveillance applications, including all-weather operational environments."
+            }
+          ]
+        },
+        {
+          "id": "pan-tilt-unit",
+          "name": "Pan Tilt Unit",
+          "image": "img/assets/products/lrss/img-3.jpeg",
+          "items": [
+            {
+              "id": "lrss-ptu-1",
+              "name": "OTL- UPT100 U-Type Direct Drive Precision Gimbal",
+              "code": "OTL- UPT100 U-Type  –  2-Axis Electro-Optical Motion Platform",
+              "thumbnail": "img/assets/products/lrss/img-3.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_3-1.jpg",
+                "img/assets/articlePortfolioDetails/item_3-2.jpg"
+              ],
+              "description": "The U-Type Direct Drive Precision Gimbal is a high-precision, dual-axis motion platform designed for advanced electro-optical payloads and stabilization applications. Featuring a high-rigidity U-shaped frame, integrated direct-drive torque motors, and high-resolution absolute encoders, it delivers precise positioning, fast dynamic response, and smooth motion control. Its aerospace-grade aluminum alloy structure provides an excellent balance of strength and lightweight construction, while stainless steel transmission components enhance wear resistance, corrosion protection, and long-term operational reliability. Designed for demanding applications, it provides a robust and precise platform for electro-optical sensing, tracking, and surveillance systems."
+            },
+            {
+              "id": "lrss-ptu-2",
+              "name": "OTL- UPT40 U-Type Direct Drive Precision Gimbal",
+              "code": "Dual-axis precision motion platform",
+              "thumbnail": "img/assets/products/lrss/img-3.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_3-2.jpg",
+                "img/assets/articlePortfolioDetails/item_3-3.jpg"
+              ],
+              "description": "The U-Type Direct Drive Precision Gimbal is a high-performance, dual-axis motion platform engineered for precise positioning and control of advanced electro-optical payloads. Its rigid U-shaped frame integrates direct-drive torque motors and high-resolution absolute encoders, delivering smooth motion, fast dynamic response, and accurate positioning. Constructed from aerospace-grade aluminum alloy, the main structure offers excellent strength and rigidity, while stainless steel transmission components provide enhanced wear and corrosion resistance. Combining precision engineering with durable construction, it ensures reliable operation in demanding electro-optical tracking, surveillance, and monitoring applications."
+            },
+            {
+              "id": "lrss-ptu-3",
+              "name": "OTL- UPT60 U-Type Direct Drive Precision Gimbal",
+              "code": "Dual-axis electro-optical motion platform",
+              "thumbnail": "img/assets/products/lrss/img-3.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_3-3.jpg",
+                "img/assets/articlePortfolioDetails/item_3-4.jpg"
+              ],
+              "description": "The U-Type Direct Drive Precision Gimbal is a high-precision, dual-axis motion platform engineered for advanced electro-optical payloads. Featuring a rigid U-shaped frame, direct-drive torque motors, and high-resolution absolute encoders, it delivers accurate positioning, fast dynamic response, and smooth motion control. Its aerospace-grade aluminum alloy structure provides excellent strength and rigidity, while stainless steel transmission components enhance wear resistance, corrosion protection, and long-term reliability. Designed for demanding operating environments, it offers a dependable motion control solution for electro-optical tracking, surveillance, and monitoring systems."
+            }
+          ]
+        },
+        {
+          "id": "ptz-long-range-camera",
+          "name": "PTZ Long Range Camera",
+          "image": "img/assets/products/lrss/img-4.jpeg",
+          "items": [
+            {
+              "id": "lrss-ptz-1",
+              "name": "Security Camera Product Portfolio",
+              "code": "2025H2",
+              "thumbnail": "img/assets/products/lrss/img-4.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-1.jpg",
+                "img/assets/articlePortfolioDetails/item_4-2.jpg"
+              ],
+              "description": "The Security Camera Product Portfolio (2025 H2) is a comprehensive, editable catalog showcasing a diverse range of advanced surveillance and security solutions. It covers multispectral long-range PTZ systems, bispectral positioning cameras, network PTZ and dome cameras, bullet cameras, edge AI boxes, and control keyboards. The portfolio highlights key technologies including multispectral imaging, ultra-long-range observation, precision PTZ positioning, AI-powered detection and tracking, and all-weather surveillance capabilities. Designed to support product evaluation and selection, the catalog presents model-specific descriptions and specifications, with optional sensors, thermal imaging channels, illuminators, interfaces, and power configurations varying across models."
+            }
+          ]
+        },
+        {
+          "id": "tripod-positioner-unit",
+          "name": "Tripod/Positioner Unit",
+          "image": "img/assets/products/lrss/img-5.jpeg",
+          "items": [
+            {
+              "id": "lrss-tpu-1",
+              "name": "OTL-2010TS | HEAVY DUTY TRIPOD",
+              "code": "OTL-2010TS",
+              "thumbnail": "img/assets/products/lrss/img-5.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-2.jpg",
+                "img/assets/articlePortfolioDetails/item_4-3.jpg"
+              ],
+              "description": "The 2010TS Heavy-Duty Tripod is a robust and portable mounting solution designed for pan-tilt units and other heavy equipment, supporting a maximum load capacity of 200 kg. Constructed from durable aluminum alloy and stainless steel, it combines strength and stability with a lightweight tripod weight of up to 14 kg. Its adjustable height ranges from 860 mm to 1,520 mm, while the maximum transport length of 980 mm makes it convenient to carry and deploy. Equipped with ground-mounting feet brackets and a customizable mounting plate, it offers flexible installation options. A dedicated carrying bag is included, making it suitable for field operations and demanding surveillance applications."
+            },
+            {
+              "id": "lrss-tpu-2",
+              "name": "OTL-9116Y | HEAVY DUTY TRIPOD",
+              "code": "OTL-9116Y",
+              "thumbnail": "img/assets/products/lrss/img-5.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-3.jpg",
+                "img/assets/articlePortfolioDetails/item_4-4.jpg"
+              ],
+              "description": "The 9116Y Heavy-Duty Tripod is a durable and portable mounting solution designed for pan-tilt positioners and other heavy equipment, supporting a maximum load capacity of 110 kg (242 lb). Constructed from aluminum alloy, it provides a strong and stable platform while maintaining a maximum weight of just 11.5 kg. Its adjustable height ranges from 760 mm to 1,480 mm, with a maximum transport length of 950 mm for convenient handling and transportation. Equipped with ground-mounting feet brackets and a customizable mounting plate, it offers flexible installation options for different equipment configurations. A dedicated carrying bag is included, making it suitable for field deployment and demanding surveillance applications."
+            }
+          ]
+        },
+        {
+          "id": "uncooled-thermal-products",
+          "name": "Uncooled Thermal Products",
+          "image": "img/assets/products/lrss/img-6.jpeg",
+          "categories": [
+            {
+              "id": "lwir-thermal-zoom-lenses",
+              "name": "LWIR Thermal Zoom Lenses",
+              "image": "img/assets/products/lrss/img-6.jpeg",
+              "items": [
+                {
+                  "id": "lrss-utp-1",
+                  "name": "LWIR Motorized Zoom Lens Series (25–230 mm Lens)",
+                  "code": "25–230 mm Lens",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_1-1.jpg",
+                    "img/assets/articlePortfolioDetails/item_1-2.jpg"
+                  ],
+                  "description": "The LWIR Continuous Zoom Lens (25–230 mm) is a motorized thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into advanced thermal camera systems. Featuring a continuous 25–230 mm focal-length range and electric focusing, it provides flexible magnification and precise focus adjustment, with a focus range extending from 2.5 m to infinity. Compatible with 640 × 512 thermal detector formats, it delivers average optical transmission above 84% for reliable imaging performance. Its first-lens assembly features IP67 protection, providing enhanced resistance to dust and water, while its specified operating and storage temperature ranges support deployment in demanding environmental conditions. Designed for advanced LWIR imaging applications, it offers a dependable optical solution for security, industrial monitoring, and long-range thermal surveillance."
+                },
+                {
+                  "id": "lrss-utp-2",
+                  "name": "LWIR ZOOM LENS – 25-225 mm",
+                  "code": "CR-15F1-25-225",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_1-2.jpg",
+                    "img/assets/articlePortfolioDetails/item_1-3.jpg"
+                  ],
+                  "description": "The LWIR Continuous Zoom Lens (25–225 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into advanced infrared camera systems. Featuring a continuous focal-length range of 25–225 mm and an adjustable F-number of F1.0–F1.5, it provides flexible magnification and enhanced imaging performance across varying observation distances. Operating within the 8–12 μm long-wave infrared spectral range, it is compatible with high-resolution 1280 × 1024 thermal detectors featuring 12 μm pixel pitch. Its electric focusing mechanism enables precise and convenient focus adjustment, making it suitable for demanding thermal imaging applications requiring reliable long-range observation and detailed infrared imaging."
+                },
+                {
+                  "id": "lrss-utp-3",
+                  "name": "LWIR ZOOM LENS (L-F1.0 | 30-150 mm)",
+                  "code": "L-F1.0 | 30-150 mm",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_1-3.jpg",
+                    "img/assets/articlePortfolioDetails/item_1-4.jpg"
+                  ],
+                  "description": "The LWIR Continuous Zoom Lens (30–150 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into advanced infrared camera systems. Featuring a continuous focal-length range of 30–150 mm and an F-number of F1.0–F1.2, it delivers flexible magnification and reliable imaging performance across varying observation distances. Operating within the 8–12 μm long-wave infrared spectral range, it is compatible with high-resolution 1280 × 1024 thermal detectors featuring a 12 μm pixel pitch. With average optical transmission exceeding 84%, it supports efficient infrared signal transmission and image quality. An optional diamond-like carbon (DLC) external coating provides an additional surface protection option, making the lens suitable for demanding thermal imaging and surveillance applications."
+                },
+                {
+                  "id": "lrss-utp-4",
+                  "name": "LWIR ZOOM LENS (L-F1.2 | 30-150 mm)",
+                  "code": "L-F1.2 | 30-150 mm",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_1-4.jpg",
+                    "img/assets/articlePortfolioDetails/item_1-5.jpg"
+                  ],
+                  "description": "The LWIR Continuous Zoom Lens (30–150 mm) is a thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into infrared camera systems. Featuring a continuous focal-length range of 30–150 mm and an F/1.2 aperture, it delivers flexible magnification and reliable imaging performance across varying observation distances. Operating within the 8–12 μm long-wave infrared spectral range, it is compatible with 640 × 512 thermal detectors featuring a 12 μm pixel pitch. Its electric focusing mechanism enables precise focus adjustment, while average optical transmission exceeding 84% supports efficient infrared signal transmission. An optional diamond-like carbon (DLC) external coating provides an additional surface protection option, making it suitable for demanding thermal imaging and surveillance applications."
+                },
+                {
+                  "id": "lrss-utp-5",
+                  "name": "MOTORIZED CONTINUOUS ZOOM LENS (30–300 mm LWIR)",
+                  "code": "30–300 mm LWIR",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_1-5.jpg",
+                    "img/assets/articlePortfolioDetails/item_2-1.jpg"
+                  ],
+                  "description": "The LWIR Continuous Zoom Lens (30–300 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance and monitoring applications. Featuring a motorized focus mechanism and a 30–300 mm focal-length range with 10× continuous optical zoom, it provides flexible magnification for observing targets at varying distances. Its F-number ranges from F/0.8 at 30 mm to F/1.3 at 300 mm, supporting effective infrared imaging across the zoom range. Operating within the 8–12 μm long-wave infrared spectral range, the lens is designed for integration into advanced thermal imaging systems. The supplied mechanical drawing provides additional dimensional details for mechanical integration and verification."
+                }
+              ]
+            },
+            {
+              "id": "uncooled-thermal-camera-module",
+              "name": "Uncooled Thermal Camera Module",
+              "image": "img/assets/products/lrss/img-6.jpeg",
+              "items": [
+                {
+                  "id": "lrss-utp-6",
+                  "name": "10X Zoom Thermal Module (OTL- HP TC121023)",
+                  "code": "OTL- HP TC121023",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_2-1.jpg",
+                    "img/assets/articlePortfolioDetails/item_2-2.jpg"
+                  ],
+                  "description": "The OTL-HP TC121023 10× Zoom Thermal Module is an advanced uncooled thermal imaging solution developed using modern infrared detector technology, optical systems, and digital image-processing algorithms. It features a high-resolution 1280 × 1024 vanadium oxide (VOx) detector with a 12 μm pixel pitch, operating in the 8–14 μm long-wave infrared spectral band. With a NETD of 45 mK, it delivers detailed thermal images with enhanced sensitivity, even in challenging weather conditions such as fog, rain, and snow. Its advanced WZ non-uniformity correction technology improves image uniformity and dynamic range, while SDE digital image processing reduces image noise and supports 16 pseudo-color display modes. The module also provides network output, SDK support, and ONVIF protocol compatibility for system integration and customer development. Additional features include thermal camera life-index recording, wide-range power input, and convenient connectivity and operation. It is suitable for remote observation, fire prevention, security surveillance, critical-area protection, law enforcement, scientific research, and other civil applications."
+                },
+                {
+                  "id": "lrss-utp-7",
+                  "name": "OTL-LWH10X-230 1280 × 1024 23–230 mm (CONTINUOUS ZOOM NETWORK THERMAL CAMERA MODULE)",
+                  "code": "High-Resolution Uncooled LWIR Thermal Imaging CONTINUOUS ZOOM NETWORK THERMAL CAMERA MODULE",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_2-2.jpg",
+                    "img/assets/articlePortfolioDetails/item_2-3.jpg"
+                  ],
+                  "description": "The 1280 × 1024 10× Zoom Thermal Camera Module is a high-performance long-range thermal imaging solution designed for advanced surveillance, observation, and network-based security systems. It features a high-sensitivity 12 μm vanadium oxide (VOx) uncooled detector combined with a 23–230 mm continuous zoom lens, providing 10× optical zoom and an F0.95–F1.5 aperture. Its horizontal field of view ranges from 36.9° to 3.82°, with continuous autofocus for flexible target observation. An advanced thermal ASIC with AI image processing incorporates 2DNR, 3DNR, SNC, FPNC, EE, DRC, and AGC algorithms to enhance image clarity and quality. Intelligent analytics support perimeter intrusion detection, abnormal behavior analysis, and fire detection with alarms. Adaptive parfocal technology compensates for thermal drift across the operating temperature range, helping maintain focus during changing environmental conditions. For system integration, the module supports VISCA and Pelco protocols, ONVIF, HTTP CGI, and Ethernet, CVBS, USB, and SDI video outputs. Under the specified reference conditions, its detection ranges reach up to 1.7 km for flames, 9.6 km for humans, and 29.4 km for vehicles or small vessels."
+                },
+                {
+                  "id": "lrss-utp-8",
+                  "name": "OTL-LWS10X-230 640 × 512 23–230 mm (CONTINUOUS ZOOM NETWORK THERMAL CAMERA MODULE)",
+                  "code": "Uncooled LWIR Thermal Imaging – CONTINUOUS ZOOM NETWORK THERMAL CAMERA MODULE",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_2-3.jpg",
+                    "img/assets/articlePortfolioDetails/item_2-4.jpg"
+                  ],
+                  "description": "The 640 × 512 10× Zoom Thermal Camera Module is an advanced long-range thermal imaging solution designed for surveillance, remote observation, and network-based security applications. It features a high-sensitivity 12 μm vanadium oxide (VOx) uncooled detector paired with a 23–230 mm continuous zoom lens, delivering 10× optical zoom and an F0.95–F1.5 aperture. With a horizontal field of view ranging from 18.9° to 1.91° and continuous autofocus, it provides flexible observation across different target distances. An advanced thermal ASIC with AI image processing incorporates 2DNR, 3DNR, SNC, FPNC, EE, DRC, and AGC algorithms to enhance image clarity and quality. Its intelligent analytics support perimeter intrusion detection, abnormal behavior analysis, and fire detection with alarms. Adaptive parfocal technology compensates for thermal drift across the operating temperature range, helping maintain focus under changing environmental conditions. The module supports VISCA and Pelco protocols, ONVIF, HTTP CGI, and Ethernet, CVBS, USB, and SDI video outputs for convenient system integration. Under the specified reference conditions, its detection ranges reach up to 1.6 km for flames, 9.6 km for humans, and 29.3 km for vehicles or small vessels."
+                },
+                {
+                  "id": "lrss-utp-9",
+                  "name": "OTL-TC6300-75 Temperature Measurement Thermal Module",
+                  "code": "OTL-TC6300-75",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_2-4.jpg",
+                    "img/assets/articlePortfolioDetails/item_2-5.jpg"
+                  ],
+                  "description": "The OTL-TC6300-75 IP Thermal Module is an advanced uncooled infrared imaging solution designed for remote observation, surveillance, and network-based security applications. It features a 640 × 512 vanadium oxide (VOx) detector array operating in the 8–14 μm long-wave infrared spectral band, delivering reliable thermal imaging in challenging environmental conditions, including dust, fog, rain, and darkness. With a NETD of 35 mK, it provides enhanced thermal sensitivity and image detail, even in foggy, rainy, and snowy weather. Its advanced WZ non-uniformity correction technology improves image uniformity and dynamic range, while SDE digital image processing reduces image noise and supports 16 pseudo-color display modes. Integrated network encoding and network-port output enable remote video transmission and system connectivity. The module also supports SDK development and ONVIF protocol integration, along with a thermal camera life-index recording function. It is suitable for fire prevention, security surveillance, critical-area protection, law enforcement, scientific research, and other remote monitoring applications."
+                },
+                {
+                  "id": "lrss-utp-10",
+                  "name": "UNCOOLED LWIR – THERMAL CAMERA MODULE (OTL- VS SCM61505NR)",
+                  "code": "OTL- VS SCM61505NR",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_3-1.jpg",
+                    "img/assets/articlePortfolioDetails/item_3-2.jpg"
+                  ],
+                  "description": "The VS-SCM61505NR Network Thermal Camera Module is a long-range thermal imaging solution designed for remote surveillance, perimeter protection, and security monitoring. It features a 640 × 512 vanadium oxide (VOx) uncooled infrared sensor paired with a 30–150 mm motorized zoom lens, providing flexible magnification and precise observation of distant targets. According to the source's reference detection specifications, the module can detect flames at approximately 1 km, people at 6 km, and vehicles or small boats at 19 km. The detailed DRI reference table lists corresponding detection distances of 1,083 m, 6,250 m, and 19,167 m, respectively. Actual detection performance may vary depending on environmental conditions and operating circumstances."
+                },
+                {
+                  "id": "lrss-utp-11",
+                  "name": "UNCOOLED LWIR – THERMAL CAMERA MODULE (OTL- VS SCMA1505NR)",
+                  "code": "OTL- VS SCMA1505NR",
+                  "thumbnail": "img/assets/products/lrss/img-6.jpeg",
+                  "images": [
+                    "img/assets/articlePortfolioDetails/item_3-3.jpg",
+                    "img/assets/articlePortfolioDetails/item_3-4.jpg"
+                  ],
+                  "description": "The VS-SCMA1505NR Network Thermal Camera Module is a high-resolution thermal imaging solution designed for long-range surveillance, remote observation, and security monitoring. It features a 1280 × 1024 vanadium oxide (VOx) uncooled infrared sensor paired with a 30–150 mm motorized zoom lens, enabling flexible magnification and detailed observation of distant targets. According to the source specifications, the module offers reference detection ranges of approximately 1 km for flames, 6 km for people, and 19 km for vehicles or small boats. The detailed DRI table specifies corresponding detection distances of 1,083 m, 6,250 m, and 19,167 m, respectively. These values are provided for reference, as actual detection performance may vary depending on environmental conditions and operating circumstances."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "visible-camera-module",
+          "name": "Visible Camera Module",
+          "image": "img/assets/products/lrss/img-7.jpeg",
+          "items": [
+            {
+              "id": "lrss-vcm-1",
+              "name": "HD Visible Light Telephoto Camera (OTL- HP VC2075)",
+              "code": "OTL- HP VC2075",
+              "thumbnail": "img/assets/products/lrss/img-7.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-1.jpg",
+                "img/assets/articlePortfolioDetails/item_4-2.jpg"
+              ],
+              "description": "The OTL-HP VC2075 HD Visible-Light Telephoto Camera is a high-performance, long-range surveillance solution designed for monitoring remote and challenging environments. Featuring a 1/1.8-inch CMOS sensor with 2MP Full HD resolution (1920 × 1080), it combines a large-aperture lens with an ultra-long telephoto zoom range of 12.5–750 mm for detailed observation over extended distances. Its precision motorized zoom and autofocus system, together with dual optical and electronic fog removal, enhances image clarity in low-visibility conditions. Advanced image processing features, including wide dynamic range, backlight compensation, digital noise reduction, electronic image stabilization, and TCS temperature compensation, ensure reliable imaging across changing environmental conditions. With intelligent video analytics for intrusion detection, boundary crossing, unattended objects, loitering, and abnormal crowd movement, alongside H.265/H.264/MJPEG compression and support for ONVIF, GB28181, RTSP, and other network protocols, it provides a comprehensive surveillance solution for coastal security, military facilities, railways, forests, oilfields, rivers, and highways."
+            },
+            {
+              "id": "lrss-vcm-2",
+              "name": "OTL Camera Module",
+              "code": "2025H2",
+              "thumbnail": "img/assets/products/lrss/img-7.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-2.jpg",
+                "img/assets/articlePortfolioDetails/item_4-3.jpg"
+              ],
+              "description": "The Camera Modules & Accessories Product Portfolio (2025 H2) is a comprehensive, editable catalog showcasing a wide range of advanced imaging technologies and supporting components. It covers visible-light zoom cameras, uncooled and cooled thermal imaging modules, SWIR camera modules, laser IR illuminators, laser rangefinders, and camera expansion boards. The portfolio highlights key capabilities such as high-resolution imaging from 2MP to 8MP, long-range optical zoom up to 1200 mm, electronic and optical image stabilization, digital and optical defogging, intelligent analytics, and multiple network and digital interfaces. It also provides an overview of the visible, NIR, SWIR, MWIR, and LWIR spectral ranges, with model-specific specifications and configurations organized for easy comparison and product selection."
+            },
+            {
+              "id": "lrss-vcm-3",
+              "name": "OTL-V4M52775-OE 4MP 52X ZOOM AI ISP CAMERA MODULE",
+              "code": "Long-range imaging performance in a compact camera module",
+              "thumbnail": "img/assets/products/lrss/img-7.jpeg",
+              "images": [
+                "img/assets/articlePortfolioDetails/item_4-3.jpg",
+                "img/assets/articlePortfolioDetails/item_4-4.jpg"
+              ],
+              "description": "The 4MP Sony STARVIS 52× Optical Zoom Camera Module is a high-performance imaging solution designed for integration into heavy-duty PTZ surveillance systems. Featuring a 1/1.8-inch 4MP Sony STARVIS progressive-scan CMOS sensor powered by Vmage AI ISP image processing, it delivers enhanced image quality and detailed long-range observation. Its 15–775 mm motorized lens provides 52× optical zoom, complemented by 16× digital zoom for flexible target monitoring. Advanced imaging features, including optical defog, heat haze reduction, electronic image stabilization, and temperature-compensated lens control, help maintain image clarity under challenging environmental conditions. With dual network and MIPI output interfaces and a precision stepper motor drive rated for up to one million operations, it offers reliable performance and flexible integration into advanced PTZ camera systems."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
