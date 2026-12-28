@@ -51,7 +51,8 @@
 
 $(document).ready(function () {
 	const catalogReady = window.__catalogReady || Promise.resolve();
-	Promise.all([document.fonts.ready, catalogReady]).then(() => {
+	const layoutReady = window.__layoutReady || Promise.resolve();
+	Promise.all([document.fonts.ready, catalogReady, layoutReady]).then(() => {
 		var
 			sectionFullscreen4 = new SectionFullscreen4(),
 			sectionFullscreen1 = new SectionFullscreen1(),

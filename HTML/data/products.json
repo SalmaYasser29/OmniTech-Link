@@ -74,7 +74,10 @@
               "thumbnail": "img/assets/products/cctv/img-3.jpeg",
               "images": [
                 "img/assets/items/cctv/video_rec/img_1.jpeg",
-                "img/assets/articlePortfolioDetails/item_2-2.jpg"
+                "img/assets/items/cctv/video_rec/img_2.jpeg",
+                "img/assets/items/cctv/video_rec/img_3.jpeg",
+                "img/assets/items/cctv/video_rec/img_4.jpeg",
+                "img/assets/items/cctv/video_rec/img_5.jpeg"
               ],
               "description": "The Omnitechlink VMS Enterprise Server is a powerful and scalable video management solution designed for centralized security monitoring and reliable surveillance operations. Featuring a client/server architecture, expandable storage capacity of up to 40TB, and advanced redundancy technologies such as N+M Failover and load balancing, it ensures high data availability and system reliability. With multi-server integration, versatile connectivity, and compatibility with Omnitechlink and third-party network cameras and sensors, it provides flexible surveillance management. Its automatic power recovery, energy-efficient design, and 3-year appliance warranty make it a dependable solution for professional security applications."
             },
@@ -84,8 +87,11 @@
               "code": "OTL-NVR1604-A | OTL-NVR1608-A",
               "thumbnail": "img/assets/products/cctv/img-3.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-3.jpg",
-                "img/assets/articlePortfolioDetails/item_2-4.jpg"
+                "img/assets/items/cctv/video_rec/img_6.jpeg",
+                "img/assets/items/cctv/video_rec/img_7.jpeg",
+                "img/assets/items/cctv/video_rec/img_8.jpeg",
+                "img/assets/items/cctv/video_rec/img_9.jpeg",
+                "img/assets/items/cctv/video_rec/img_10.jpeg"
               ],
               "description": "The Omnitechlink Storage Server provides a flexible and reliable storage solution for professional video surveillance systems. Supporting up to 16 hard drives of 20TB each, it offers substantial expandable storage capacity to meet growing data requirements. Its multi-server architecture enables centralized data management and high data availability, while automatic hardware-based power recovery ensures reliable operation and simplified maintenance. Fully compatible with Omnitechlink network cameras, sensors, and third-party IP cameras, it delivers a scalable storage solution for integrated security systems."
             }
@@ -113,8 +119,8 @@
               "code": "OTL26-IBWG-19",
               "thumbnail": "img/assets/products/network/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-1.jpg",
-                "img/assets/articlePortfolioDetails/item_1-2.jpg"
+                "img/assets/items/network-system-solutions/racks&cabients/img_1.jpeg",
+                "img/assets/items/network-system-solutions/racks&cabients/img_2.jpeg"
               ],
               "description": "The Pro 19 Elite Wall-Mount Security Command Center is an all-in-one surveillance enclosure designed to combine professional aesthetics, secure equipment housing, and efficient system management. Featuring an integrated 19-inch monitor, heavy-duty steel construction, and dual-lock protection, it provides a clean and organized solution for security installations. Its spacious internal design ensures concealed cable management, while the dual-fan cooling system and passive ventilation maintain optimal operating conditions. With convenient screen controls, modular DIN-rail power distribution, and a robust wall-mount design, the Pro 19 Elite delivers a reliable, space-saving, and professional surveillance workstation ideal for offices, reception areas, and security control environments."
             },
@@ -124,8 +130,7 @@
               "code": "OTL26-IBFS-1935H-SL",
               "thumbnail": "img/assets/products/network/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-2.jpg",
-                "img/assets/articlePortfolioDetails/item_1-3.jpg"
+                "img/assets/items/network-system-solutions/racks&cabients/img_3.jpeg"
               ],
               "description": "The OmniTech Link Smart Locker System with Integrated Access Control is an advanced electronic storage solution designed to provide secure, controlled, and traceable access to valuable assets and equipment. Combining intelligent locker hardware with a programmable access control platform, it enables centralized management and authorized user access, enhancing security and operational efficiency. Built with durable sheet metal construction and a floor-standing design, it is suitable for professional environments such as data centers, telecommunications rooms, and control rooms, offering a reliable and organized approach to secure asset storage and management."
             },
@@ -135,8 +140,7 @@
               "code": "OTL26-IBO-200H",
               "thumbnail": "img/assets/products/network/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-3.jpg",
-                "img/assets/articlePortfolioDetails/item_1-4.jpg"
+                "img/assets/items/network-system-solutions/racks&cabients/img_4.jpeg"
               ],
               "description": "The OmniTech Link Heavy-Duty Floor-Standing Rack Cabinet is a robust equipment housing solution designed for telecom, networking, and low-current system installations. Manufactured from durable sheet metal with high precision and standard engineering tolerances, it provides reliable protection and organized accommodation for critical equipment. Featuring a spacious 2000 × 1000 × 600 mm design, it is ideal for data centers, telecommunications rooms, and control rooms, ensuring efficient equipment arrangement and dependable performance in professional environments."
             },
@@ -146,8 +150,7 @@
               "code": "OTL26-IBCO-1U-19",
               "thumbnail": "img/assets/products/network/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-4.jpg",
-                "img/assets/articlePortfolioDetails/item_1-5.jpg"
+                "img/assets/items/network-system-solutions/racks&cabients/img_5.jpeg"
               ],
               "description": "The OmniTech Link Cable Organizer is a practical cable management solution designed to ensure structured, secure, and efficient routing of power and data cables within network racks and cabinets. Featuring a durable construction, smooth cable-protective edges, and flexible horizontal or vertical mounting options, it helps maintain organized installations while improving airflow and simplifying maintenance. Compatible with standard 19-inch racks, it supports multiple height and depth configurations, with optional cable retention features. Designed for professional structured cabling environments, it helps reduce cable stress, prevent damage, and maintain a clean, organized infrastructure."
             },
@@ -157,8 +160,8 @@
               "code": "OTL-RWD1277",
               "thumbnail": "img/assets/products/network/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-1.jpg",
-                "img/assets/articlePortfolioDetails/item_2-2.jpg"
+                "img/assets/items/network-system-solutions/racks&cabients/img_6.jpeg",
+                "img/assets/items/network-system-solutions/racks&cabients/img_7.jpeg"
               ],
               "description": "The OmniTech Link 12U 19-Inch Wall-Mounted Rack Cabinet is a compact and durable equipment housing solution designed for organizing and protecting CCTV, access control, intrusion alarm, LAN, RTV, and other network systems. Featuring a double-section design, fully assembled construction, and a 5mm toughened glass front door, it provides convenient equipment access while maintaining a professional appearance. Built with robust cold-rolled steel panels and supporting a static load of up to 70 kg, it ensures reliable equipment protection. The integrated temperature and humidity controller helps monitor internal environmental conditions, making it ideal for small businesses, offices, and residential installations."
             },
@@ -168,8 +171,8 @@
               "code": "OTL-RWD966",
               "thumbnail": "img/assets/products/network/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-3.jpg",
-                "img/assets/articlePortfolioDetails/item_2-4.jpg"
+                "img/assets/items/network-system-solutions/racks&cabients/img_8.jpeg",
+                "img/assets/items/network-system-solutions/racks&cabients/img_7.jpeg"
               ],
               "description": "The OmniTech Link 9U 19-Inch Wall-Mounted Rack Cabinet is a compact and reliable equipment housing solution designed for organizing and protecting CCTV, access control, intrusion alarm, LAN, RTV, and other network systems. Featuring a double-section design and fully assembled construction, it provides convenient installation and easy equipment access. Built with durable cold-rolled steel panels, 1.5mm mounting rails, and a 5mm toughened glass front door, it ensures dependable mechanical protection and a professional appearance. The integrated temperature and humidity controller helps monitor internal environmental conditions, making it suitable for small businesses, offices, and residential installations."
             }
@@ -186,8 +189,9 @@
               "code": "OTLS10P",
               "thumbnail": "img/assets/products/network/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-4.jpg",
-                "img/assets/articlePortfolioDetails/item_2-5.jpg"
+                "img/assets/items/network-system-solutions/switches/img_1.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_2.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_3.jpeg"              
               ],
               "description": "The OTLS10P Gigabit Industrial PoE Switch is a reliable, unmanaged network switch designed for industrial environments requiring high-speed connectivity and efficient PoE power distribution. Featuring 10 Gigabit RJ45 ports, including 8 IEEE 802.3af/at PoE ports delivering up to 30W per port, it automatically detects compatible PoE devices and supplies power safely to IP cameras, wireless access points, industrial sensors, and other network equipment. With non-blocking wire-speed forwarding, PoE port prioritization, plug-and-play operation, and clear LED status indicators, it ensures simple and dependable network management. Its low-power design and durable aluminum alloy housing provide excellent heat dissipation and stable performance, making it suitable for intelligent transportation, railways, power, mining, petroleum, shipping, metallurgy, and renewable energy applications."
             },
@@ -197,8 +201,9 @@
               "code": "OTLS6P",
               "thumbnail": "img/assets/products/network/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_3-1.jpg",
-                "img/assets/articlePortfolioDetails/item_3-2.jpg"
+                "img/assets/items/network-system-solutions/switches/img_4.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_5.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_6.jpeg"
               ],
               "description": "The OTLS6P Gigabit Industrial PoE Switch is a compact and reliable networking solution designed for industrial environments requiring high-speed connectivity and efficient PoE power distribution. Featuring 6 Gigabit RJ45 ports, including 4 IEEE 802.3af/at PoE ports delivering up to 30W per port, it automatically detects compatible PoE devices and safely supplies power to wireless access points, IP cameras, industrial sensors, and other network equipment. With non-blocking wire-speed forwarding, PoE port prioritization, and plug-and-play unmanaged operation, it ensures simple installation and dependable network performance. Its low-power design, clear LED status indicators, and durable aluminum alloy housing provide excellent heat dissipation and stable operation, making it ideal for intelligent transportation, rail transit, power, mining, petroleum, maritime, metallurgy, construction, and renewable energy applications."
             },
@@ -208,8 +213,9 @@
               "code": "OTL-26-E-W-120-48",
               "thumbnail": "img/assets/products/network/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_3-3.jpg",
-                "img/assets/articlePortfolioDetails/item_3-4.jpg"
+                "img/assets/items/network-system-solutions/switches/img_7.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_8.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_9.jpeg"
               ],
               "description": "The OTL-26-E-W-120-48 120W DIN Rail Power Supply is an economical and reliable power solution designed for industrial control applications. Compliant with German industrial standards, it supports full-range AC input from 90–264VAC and is compatible with TS-35/7.5 and TS-35/15 DIN rails for easy installation. Its durable metal casing provides enhanced heat dissipation, while its efficiency of over 90% at 220V ensures energy-efficient operation. Designed to operate in air-circulated environments with temperatures ranging from -40°C to 70°C, it features constant-current overload protection and comprehensive safety protections. Suitable for inductive and capacitive loads, it delivers stable and dependable power for industrial equipment and control systems."
             },
@@ -219,8 +225,9 @@
               "code": "OTL-26-E-W-60-48",
               "thumbnail": "img/assets/products/network/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_3-3.jpg",
-                "img/assets/articlePortfolioDetails/item_3-4.jpg"
+                "img/assets/items/network-system-solutions/switches/img_10.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_11.jpeg",
+                "img/assets/items/network-system-solutions/switches/img_12.jpeg"
               ],
               "description": "The OTL-26-E-W-60-48 60W DIN Rail Power Supply is a compact and cost-effective power solution designed for industrial control applications. Compliant with German industrial standards and EN61000-3-2 requirements, it supports a wide AC input range of 90–264VAC and is compatible with TS-35/7.5 and TS-35/15 DIN rails for easy installation. Its flame-retardant plastic housing features multiple ventilation openings for natural air convection, ensuring efficient heat dissipation and reliable operation. With 88% conversion efficiency and an operating temperature range of -40°C to +70°C, it delivers dependable performance in demanding environments. Built-in short-circuit, overcurrent, and overvoltage protection ensures safe operation, while its support for inductive and capacitive loads makes it suitable for a wide range of industrial equipment and control systems."
             }
@@ -237,8 +244,10 @@
               "code": "OTL27-PIT14",
               "thumbnail": "img/assets/products/network/img-3.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-1.jpg",
-                "img/assets/articlePortfolioDetails/item_4-2.jpg"
+                "img/assets/items/network-system-solutions/tower/img_1.jpeg",
+                "img/assets/items/network-system-solutions/tower/img_2.jpeg",
+                "img/assets/items/network-system-solutions/tower/img_3.jpeg",
+                "img/assets/items/network-system-solutions/tower/img_4.jpeg"
               ],
               "description": "The OmniTechLink (OTL) Camera Towers provide a cost-effective and robust mounting solution for CCTV cameras, lighting systems, and security equipment. Available in fixed-height models ranging from 4.5m to 12m and tilt-down models from 4.5m to 14m, these towers offer excellent structural rigidity and reliable performance in exposed locations with high wind loads. Designed to accommodate medium-to-heavy camera installations, dual lighting, and CCTV systems, they are also suitable for applications where enhanced stability is essential. With a versatile range of mounting options, OTL Camera Towers are ideal for industrial and commercial premises, perimeter surveillance, utility sites, car parks, petrochemical facilities, secured compounds, and military or high-security installations."
             }
@@ -262,8 +271,8 @@
           "code": "OTL25-ESD100-5G",
           "thumbnail": "img/assets/products/smart-solution/img-1.jpeg",
           "images": [
-            "img/assets/articlePortfolioDetails/item_4-1.jpg",
-            "img/assets/articlePortfolioDetails/item_4-2.jpg"
+            "img/assets/items/smart-solutions/img_1.jpeg",
+            "img/assets/items/smart-solutions/img_2.jpeg"
           ],
           "description": "The OTL25-ESD100-5G Integrated 5G/4G Solar-Powered Network System is an industrial-grade, all-in-one connectivity solution designed for reliable operation in remote and off-grid environments. Combining a high-speed 5G/4G cellular router, PoE switch, and solar power system, it provides continuous network connectivity and power for connected devices, supporting 24-hour daily operation. It features dual external SIM card slots with load balancing and failover capabilities, Wi-Fi 6 (AX3000) for high-speed wireless connectivity, and four Gigabit RJ45 LAN/PoE ports with Auto MDI/MDIX support. Housed in a durable IP56-rated enclosure, it offers protection against dust and water, while its built-in hardware watchdog automatically restarts the system in case of failure, ensuring enhanced reliability for remote surveillance, industrial networking, and other outdoor applications."
         },
@@ -274,8 +283,8 @@
           "code": "OTL27-SCI",
           "thumbnail": "img/assets/products/smart-solution/img-2.jpeg",
           "images": [
-            "img/assets/articlePortfolioDetails/item_4-2.jpg",
-            "img/assets/articlePortfolioDetails/item_4-3.jpg"
+            "img/assets/items/smart-solutions/img_3.jpeg",
+            "img/assets/items/smart-solutions/img_4.jpeg"
           ],
           "description": "The OmniTechLink (OTL) AI Vision Engine transforms standard IP surveillance cameras into intelligent monitoring points, enabling automated analysis and enhanced operational visibility across ports and sea terminals. Designed for a proposed pilot deployment using 3–4 cameras, the solution supports vessel movement monitoring at sea terminals, container handling analytics in loading and unloading areas, and automated truck monitoring at entry and exit gates. It also enables license plate recognition and container OCR for accurate vehicle and container identification. By combining AI-powered video analytics with existing IP camera infrastructure, the solution helps improve port operations, strengthen security, and enhance the efficiency of cargo and vehicle management."
         },
@@ -286,8 +295,8 @@
           "code": "OTL27-ESS100",
           "thumbnail": "img/assets/products/smart-solution/img-3.jpeg",
           "images": [
-            "img/assets/articlePortfolioDetails/item_4-3.jpg",
-            "img/assets/articlePortfolioDetails/item_4-4.jpg"
+            "img/assets/items/smart-solutions/img_5.jpeg",
+            "img/assets/items/smart-solutions/img_6.jpeg"
           ],
           "description": "The OmniTechLink Integrated Off-Grid Solar Power Platform is a compact, pole-mounted energy solution designed to provide reliable, autonomous power for wireless communication and remote monitoring equipment in locations without access to a stable electricity grid. Featuring a 4-meter hot-dip galvanized steel pole and a 500Wp solar PV array, it combines solar power generation, battery storage, power conditioning, and protection within an integrated outdoor platform. The system incorporates a 12.8V, 200Ah LiFePO₄ battery with 2.56kWh nominal storage capacity, delivering both 12V DC battery power and 220V AC inverter output. Designed for dependable off-grid operation, it is ideal for remote industrial and commercial sites, wireless connectivity, CCTV surveillance, IoT deployments, and monitoring applications."
         }
