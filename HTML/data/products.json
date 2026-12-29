@@ -322,8 +322,9 @@
               "code": "MWIR | 30-500 mm",
               "thumbnail": "img/assets/products/lrss/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-1.jpg",
-                "img/assets/articlePortfolioDetails/item_1-2.jpg"
+                "img/assets/items/lrss/cooled-thermal-products/img_1.jpeg",
+                "img/assets/items/lrss/cooled-thermal-products/img_2.jpeg",
+                "img/assets/items/lrss/cooled-thermal-products/img_3.jpeg"
               ],
               "description": "The Long-Range Thermal Imaging Optical System is designed for precision thermal surveillance and long-distance monitoring across a wide range of operating conditions. Featuring a 30–500 mm focal length, F/4 aperture, and a 640 × 512 detector array, it operates within the 3.7–4.8 μm spectral range to deliver detailed thermal imaging. Its dual field-of-view configuration provides an 18.1° × 14.5° wide field of view (WFOV) for broad-area monitoring and a 1.1° × 0.88° narrow field of view (NFOV) for focused observation. With a depth of field extending from 27 m to infinity, DLC protective coating on the first lens, and anti-reflective coatings on internal lenses, it offers reliable optical performance, reduced distortion, and enhanced durability for demanding surveillance applications."
             },
@@ -333,8 +334,9 @@
               "code": "OTL – 1030",
               "thumbnail": "img/assets/products/lrss/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-2.jpg",
-                "img/assets/articlePortfolioDetails/item_1-3.jpg"
+                "img/assets/items/lrss/cooled-thermal-products/img_4.jpeg",
+                "img/assets/items/lrss/cooled-thermal-products/img_5.jpeg",
+                "img/assets/items/lrss/cooled-thermal-products/img_6.jpeg"
               ],
               "description": "The OTL-1030 Mid-Wave Infrared (MWIR) Continuous Zoom Lens is an advanced thermal imaging optical solution featuring a 10–300 mm focal length range for flexible wide-area monitoring and long-range observation. Its continuous zoom capability enables smooth adjustment between viewing distances, while motorized focus provides convenient and precise focusing control. Designed for integration into thermal imaging and infrared surveillance systems, it supports versatile monitoring applications requiring reliable optical performance across varying observation ranges."
             },
@@ -344,8 +346,8 @@
               "code": "OTL- 1520",
               "thumbnail": "img/assets/products/lrss/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-3.jpg",
-                "img/assets/articlePortfolioDetails/item_1-4.jpg"
+                "img/assets/items/lrss/cooled-thermal-products/img_7.jpeg",
+                "img/assets/items/lrss/cooled-thermal-products/img_8.jpeg"
               ],
               "description": "The Mid-Wave Infrared (MWIR) Continuous Zoom Lens is a high-performance thermal imaging optical solution designed for flexible surveillance and long-range observation. Featuring a 15–300 mm focal-length range, continuous zoom, and motorized focusing, it provides smooth magnification adjustment and precise focus control. Operating within the 3–5 μm spectral range with an F/4 aperture, it supports a 640 × 512 detector array with a 15 μm pixel size. Its wide field of view of 51.28° × 42.01° enables broad-area monitoring, while its narrow field of view of 1.83° × 1.47° supports detailed observation of distant targets, making it suitable for advanced thermal surveillance, security, and industrial monitoring applications."
             },
@@ -355,8 +357,8 @@
               "code": "OTL- 3220",
               "thumbnail": "img/assets/products/lrss/img-1.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_1-4.jpg",
-                "img/assets/articlePortfolioDetails/item_1-5.jpg"
+                "img/assets/items/lrss/cooled-thermal-products/img_9.jpeg",
+                "img/assets/items/lrss/cooled-thermal-products/img_10.jpeg"
               ],
               "description": "The MWIR Continuous Zoom Lens (32–660 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance and precision observation. Featuring a wide 32–660 mm focal-length range with continuous zoom and motorized focusing, it enables flexible magnification and accurate focus adjustment. Operating within the 3–5 μm spectral range with an F/4 aperture, it is compatible with a 640 × 512 detector array featuring a 15 μm pixel size. Its 17.06° × 13.69° field of view supports effective target observation and monitoring, making it suitable for advanced thermal surveillance, border security, and industrial monitoring applications."
             }
@@ -373,8 +375,8 @@
               "code": "OTL-ELRF J40",
               "thumbnail": "img/assets/products/lrss/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-1.jpg",
-                "img/assets/articlePortfolioDetails/item_2-2.jpg"
+                "img/assets/items/lrss/laser-range-finders/img_1.jpeg",
+                "img/assets/items/lrss/laser-range-finders/img_2.jpeg"
               ],
               "description": "The OTL-ELRF J40 Laser Rangefinder Module is a compact, lightweight laser ranging solution developed around a 1535 nm erbium laser. Utilizing single-pulse Time-of-Flight (TOF) technology, it provides a specified maximum measurement range of 10 km or more, with actual performance depending on target characteristics and atmospheric conditions. The module integrates the laser source, transmitting and receiving optical systems, and control circuitry into a single unit, with RS422 serial communication for seamless host-system integration. Designed for stable performance, high impact resistance, and Class 1 eye-safe operation, it is suitable for integration into handheld, vehicle-mounted, and pod-based electro-optical systems."
             },
@@ -384,8 +386,8 @@
               "code": "OTL-ELRF O52",
               "thumbnail": "img/assets/products/lrss/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-2.jpg",
-                "img/assets/articlePortfolioDetails/item_2-3.jpg"
+                "img/assets/items/lrss/laser-range-finders/img_3.jpeg",
+                "img/assets/items/lrss/laser-range-finders/img_4.jpeg"
               ],
               "description": "The OTL-ELRF O52 Laser Rangefinder Module is a compact, lightweight, and high-performance laser ranging solution designed for long-distance measurement applications. Based on a 1535 nm erbium-glass laser, it utilizes single-pulse Time-of-Flight (TOF) technology to achieve a specified maximum measuring range of 15 km or more, depending on target characteristics and atmospheric conditions. The integrated design combines the laser source, transmitting and receiving optical systems, and control circuitry, with an RS422 serial interface for reliable communication with host systems. Supplied with host test software and a communication protocol to support secondary development, it offers stable performance, high impact resistance, and Class 1 eye-safe operation, making it suitable for integration into advanced electro-optical systems."
             },
@@ -395,8 +397,8 @@
               "code": "OTL-LSP LRS 1010A",
               "thumbnail": "img/assets/products/lrss/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-3.jpg",
-                "img/assets/articlePortfolioDetails/item_2-4.jpg"
+                "img/assets/items/lrss/laser-range-finders/img_5.jpeg",
+                "img/assets/items/lrss/laser-range-finders/img_6.jpeg"
               ],
               "description": "The OTL-LSP LRS 1010A Laser Ranging Module is an eye-safe laser distance measurement solution designed for integration into advanced electro-optical systems. It accurately detects target distances and transmits measurement data to host computers through a serial communication interface. Its integrated design combines a laser source, transmitting and receiving optical systems, and control circuitry. Supporting single and continuous ranging, range strobe, front and rear target indication, and self-inspection functions, it provides versatile measurement capabilities and reliable system operation. Under specified visibility and target reflectance conditions, it achieves a vehicle ranging distance of 10 km or more, making it suitable for surveillance, target detection, and other photoelectric applications."
             },
@@ -406,8 +408,9 @@
               "code": "OTL-LSP LRS 1040F",
               "thumbnail": "img/assets/products/lrss/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-4.jpg",
-                "img/assets/articlePortfolioDetails/item_2-5.jpg"
+                "img/assets/items/lrss/laser-range-finders/img_7.jpeg",
+                "img/assets/items/lrss/laser-range-finders/img_8.jpeg",
+                "img/assets/items/lrss/laser-range-finders/img_9.jpeg"
               ],
               "description": "The OTL-LSP LRS 1040F Laser Rangefinder Module is a compact, lightweight, and high-performance laser ranging solution designed for integration into advanced electro-optical systems. Based on a self-developed 1535 nm erbium laser, it utilizes single-pulse Time-of-Flight (TOF) technology to provide a maximum measurement range of 10 km or more. Its integrated design combines the laser source, transmitting and receiving optical systems, and control circuitry, with an RS422 serial interface for reliable communication with host systems. Supplied with test software and communication protocols to support secondary development, it offers stable performance, high impact resistance, and Class 1 eye-safe operation. With target-dependent ranging capabilities of up to 12 km for large targets, 10 km for vehicles, and 5 km for personnel under specified conditions, it is suitable for handheld, vehicle-mounted, and pod-based electro-optical equipment."
             },
@@ -417,8 +420,8 @@
               "code": "OTL – JDIIV7",
               "thumbnail": "img/assets/products/lrss/img-2.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_2-5.jpg",
-                "img/assets/articlePortfolioDetails/item_2-1.jpg"
+                "img/assets/items/lrss/laser-range-finders/img_10.jpeg",
+                "img/assets/items/lrss/laser-range-finders/img_11.jpeg"
               ],
               "description": "The OTL-JDIIV7 Laser Rangefinder is a high-performance laser ranging component designed for integration into advanced photoelectric reconnaissance and surveillance systems. Operating at a 1535 nm wavelength, it provides long-range target distance measurement with a maximum range of 30 km or more and a minimum measurement range of 100 m or less. Its integrated architecture combines a laser source, transmitting and receiving optical antennas, signal acquisition and processing system, control unit, and interface circuit. Delivering measurement accuracy better than 2 m, an accuracy rate of 98% or higher, and an operating frequency of up to 5 Hz, it provides reliable distance data for target monitoring and surveillance applications, including all-weather operational environments."
             }
@@ -435,8 +438,8 @@
               "code": "OTL- UPT100 U-Type  –  2-Axis Electro-Optical Motion Platform",
               "thumbnail": "img/assets/products/lrss/img-3.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_3-1.jpg",
-                "img/assets/articlePortfolioDetails/item_3-2.jpg"
+                "img/assets/items/lrss/pan-tilt-unit/img_1.jpeg",
+                "img/assets/items/lrss/pan-tilt-unit/img_2.jpeg"
               ],
               "description": "The U-Type Direct Drive Precision Gimbal is a high-precision, dual-axis motion platform designed for advanced electro-optical payloads and stabilization applications. Featuring a high-rigidity U-shaped frame, integrated direct-drive torque motors, and high-resolution absolute encoders, it delivers precise positioning, fast dynamic response, and smooth motion control. Its aerospace-grade aluminum alloy structure provides an excellent balance of strength and lightweight construction, while stainless steel transmission components enhance wear resistance, corrosion protection, and long-term operational reliability. Designed for demanding applications, it provides a robust and precise platform for electro-optical sensing, tracking, and surveillance systems."
             },
@@ -446,8 +449,8 @@
               "code": "Dual-axis precision motion platform",
               "thumbnail": "img/assets/products/lrss/img-3.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_3-2.jpg",
-                "img/assets/articlePortfolioDetails/item_3-3.jpg"
+                "img/assets/items/lrss/pan-tilt-unit/img_3.jpeg",
+                "img/assets/items/lrss/pan-tilt-unit/img_4.jpeg"
               ],
               "description": "The U-Type Direct Drive Precision Gimbal is a high-performance, dual-axis motion platform engineered for precise positioning and control of advanced electro-optical payloads. Its rigid U-shaped frame integrates direct-drive torque motors and high-resolution absolute encoders, delivering smooth motion, fast dynamic response, and accurate positioning. Constructed from aerospace-grade aluminum alloy, the main structure offers excellent strength and rigidity, while stainless steel transmission components provide enhanced wear and corrosion resistance. Combining precision engineering with durable construction, it ensures reliable operation in demanding electro-optical tracking, surveillance, and monitoring applications."
             },
@@ -457,8 +460,8 @@
               "code": "Dual-axis electro-optical motion platform",
               "thumbnail": "img/assets/products/lrss/img-3.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_3-3.jpg",
-                "img/assets/articlePortfolioDetails/item_3-4.jpg"
+                "img/assets/items/lrss/pan-tilt-unit/img_5.jpeg",
+                "img/assets/items/lrss/pan-tilt-unit/img_6.jpeg"
               ],
               "description": "The U-Type Direct Drive Precision Gimbal is a high-precision, dual-axis motion platform engineered for advanced electro-optical payloads. Featuring a rigid U-shaped frame, direct-drive torque motors, and high-resolution absolute encoders, it delivers accurate positioning, fast dynamic response, and smooth motion control. Its aerospace-grade aluminum alloy structure provides excellent strength and rigidity, while stainless steel transmission components enhance wear resistance, corrosion protection, and long-term reliability. Designed for demanding operating environments, it offers a dependable motion control solution for electro-optical tracking, surveillance, and monitoring systems."
             }
@@ -475,8 +478,20 @@
               "code": "2025H2",
               "thumbnail": "img/assets/products/lrss/img-4.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-1.jpg",
-                "img/assets/articlePortfolioDetails/item_4-2.jpg"
+                "img/assets/items/lrss/ptz/img_1.jpeg",
+                "img/assets/items/lrss/ptz/img_2.jpeg",
+                "img/assets/items/lrss/ptz/img_3.jpeg",
+                "img/assets/items/lrss/ptz/img_4.jpeg",
+                "img/assets/items/lrss/ptz/img_5.jpeg",
+                "img/assets/items/lrss/ptz/img_6.jpeg",
+                "img/assets/items/lrss/ptz/img_7.jpeg",
+                "img/assets/items/lrss/ptz/img_8.jpeg",
+                "img/assets/items/lrss/ptz/img_9.jpeg",
+                "img/assets/items/lrss/ptz/img_10.jpeg",
+                "img/assets/items/lrss/ptz/img_11.jpeg",
+                "img/assets/items/lrss/ptz/img_12.jpeg",
+                "img/assets/items/lrss/ptz/img_13.jpeg",
+                "img/assets/items/lrss/ptz/img_14.jpeg"
               ],
               "description": "The Security Camera Product Portfolio (2025 H2) is a comprehensive, editable catalog showcasing a diverse range of advanced surveillance and security solutions. It covers multispectral long-range PTZ systems, bispectral positioning cameras, network PTZ and dome cameras, bullet cameras, edge AI boxes, and control keyboards. The portfolio highlights key technologies including multispectral imaging, ultra-long-range observation, precision PTZ positioning, AI-powered detection and tracking, and all-weather surveillance capabilities. Designed to support product evaluation and selection, the catalog presents model-specific descriptions and specifications, with optional sensors, thermal imaging channels, illuminators, interfaces, and power configurations varying across models."
             }
