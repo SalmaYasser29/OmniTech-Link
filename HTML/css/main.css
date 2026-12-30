@@ -673,7 +673,7 @@ blockquote cite:before {
   z-index: 0;
 }
 .button:focus {
-  color: #E89520!important;
+  color: #fff!important;
   outline: none;
 }
 .button:hover {
