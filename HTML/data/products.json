@@ -491,7 +491,15 @@
                 "img/assets/items/lrss/ptz/img_11.jpeg",
                 "img/assets/items/lrss/ptz/img_12.jpeg",
                 "img/assets/items/lrss/ptz/img_13.jpeg",
-                "img/assets/items/lrss/ptz/img_14.jpeg"
+                "img/assets/items/lrss/ptz/img_14.jpeg",
+                "img/assets/items/lrss/ptz/img_15.jpeg",
+                "img/assets/items/lrss/ptz/img_16.jpeg",
+                "img/assets/items/lrss/ptz/img_17.jpeg",
+                "img/assets/items/lrss/ptz/img_18.jpeg",
+                "img/assets/items/lrss/ptz/img_19.jpeg",
+                "img/assets/items/lrss/ptz/img_20.jpeg",
+                "img/assets/items/lrss/ptz/img_21.jpeg",
+                "img/assets/items/lrss/ptz/img_22.jpeg"
               ],
               "description": "The Security Camera Product Portfolio (2025 H2) is a comprehensive, editable catalog showcasing a diverse range of advanced surveillance and security solutions. It covers multispectral long-range PTZ systems, bispectral positioning cameras, network PTZ and dome cameras, bullet cameras, edge AI boxes, and control keyboards. The portfolio highlights key technologies including multispectral imaging, ultra-long-range observation, precision PTZ positioning, AI-powered detection and tracking, and all-weather surveillance capabilities. Designed to support product evaluation and selection, the catalog presents model-specific descriptions and specifications, with optional sensors, thermal imaging channels, illuminators, interfaces, and power configurations varying across models."
             }
@@ -508,8 +516,7 @@
               "code": "OTL-2010TS",
               "thumbnail": "img/assets/products/lrss/img-5.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-2.jpg",
-                "img/assets/articlePortfolioDetails/item_4-3.jpg"
+                "img/assets/items/lrss/tripod/img_1.jpeg"
               ],
               "description": "The 2010TS Heavy-Duty Tripod is a robust and portable mounting solution designed for pan-tilt units and other heavy equipment, supporting a maximum load capacity of 200 kg. Constructed from durable aluminum alloy and stainless steel, it combines strength and stability with a lightweight tripod weight of up to 14 kg. Its adjustable height ranges from 860 mm to 1,520 mm, while the maximum transport length of 980 mm makes it convenient to carry and deploy. Equipped with ground-mounting feet brackets and a customizable mounting plate, it offers flexible installation options. A dedicated carrying bag is included, making it suitable for field operations and demanding surveillance applications."
             },
@@ -519,8 +526,8 @@
               "code": "OTL-9116Y",
               "thumbnail": "img/assets/products/lrss/img-5.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-3.jpg",
-                "img/assets/articlePortfolioDetails/item_4-4.jpg"
+                "img/assets/items/lrss/tripod/img_2.jpeg",
+                "img/assets/items/lrss/tripod/img_3.jpeg"
               ],
               "description": "The 9116Y Heavy-Duty Tripod is a durable and portable mounting solution designed for pan-tilt positioners and other heavy equipment, supporting a maximum load capacity of 110 kg (242 lb). Constructed from aluminum alloy, it provides a strong and stable platform while maintaining a maximum weight of just 11.5 kg. Its adjustable height ranges from 760 mm to 1,480 mm, with a maximum transport length of 950 mm for convenient handling and transportation. Equipped with ground-mounting feet brackets and a customizable mounting plate, it offers flexible installation options for different equipment configurations. A dedicated carrying bag is included, making it suitable for field deployment and demanding surveillance applications."
             }
@@ -542,8 +549,10 @@
                   "code": "25–230 mm Lens",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_1-1.jpg",
-                    "img/assets/articlePortfolioDetails/item_1-2.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_1.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_2.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_3.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_4.jpeg"
                   ],
                   "description": "The LWIR Continuous Zoom Lens (25–230 mm) is a motorized thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into advanced thermal camera systems. Featuring a continuous 25–230 mm focal-length range and electric focusing, it provides flexible magnification and precise focus adjustment, with a focus range extending from 2.5 m to infinity. Compatible with 640 × 512 thermal detector formats, it delivers average optical transmission above 84% for reliable imaging performance. Its first-lens assembly features IP67 protection, providing enhanced resistance to dust and water, while its specified operating and storage temperature ranges support deployment in demanding environmental conditions. Designed for advanced LWIR imaging applications, it offers a dependable optical solution for security, industrial monitoring, and long-range thermal surveillance."
                 },
@@ -553,8 +562,8 @@
                   "code": "CR-15F1-25-225",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_1-2.jpg",
-                    "img/assets/articlePortfolioDetails/item_1-3.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_5.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_6.jpeg"
                   ],
                   "description": "The LWIR Continuous Zoom Lens (25–225 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into advanced infrared camera systems. Featuring a continuous focal-length range of 25–225 mm and an adjustable F-number of F1.0–F1.5, it provides flexible magnification and enhanced imaging performance across varying observation distances. Operating within the 8–12 μm long-wave infrared spectral range, it is compatible with high-resolution 1280 × 1024 thermal detectors featuring 12 μm pixel pitch. Its electric focusing mechanism enables precise and convenient focus adjustment, making it suitable for demanding thermal imaging applications requiring reliable long-range observation and detailed infrared imaging."
                 },
@@ -564,8 +573,9 @@
                   "code": "L-F1.0 | 30-150 mm",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_1-3.jpg",
-                    "img/assets/articlePortfolioDetails/item_1-4.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_7.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_8.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_9.jpeg"
                   ],
                   "description": "The LWIR Continuous Zoom Lens (30–150 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into advanced infrared camera systems. Featuring a continuous focal-length range of 30–150 mm and an F-number of F1.0–F1.2, it delivers flexible magnification and reliable imaging performance across varying observation distances. Operating within the 8–12 μm long-wave infrared spectral range, it is compatible with high-resolution 1280 × 1024 thermal detectors featuring a 12 μm pixel pitch. With average optical transmission exceeding 84%, it supports efficient infrared signal transmission and image quality. An optional diamond-like carbon (DLC) external coating provides an additional surface protection option, making the lens suitable for demanding thermal imaging and surveillance applications."
                 },
@@ -575,8 +585,8 @@
                   "code": "L-F1.2 | 30-150 mm",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_1-4.jpg",
-                    "img/assets/articlePortfolioDetails/item_1-5.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_10.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_11.jpeg"
                   ],
                   "description": "The LWIR Continuous Zoom Lens (30–150 mm) is a thermal imaging optical solution designed for long-range surveillance, monitoring, and integration into infrared camera systems. Featuring a continuous focal-length range of 30–150 mm and an F/1.2 aperture, it delivers flexible magnification and reliable imaging performance across varying observation distances. Operating within the 8–12 μm long-wave infrared spectral range, it is compatible with 640 × 512 thermal detectors featuring a 12 μm pixel pitch. Its electric focusing mechanism enables precise focus adjustment, while average optical transmission exceeding 84% supports efficient infrared signal transmission. An optional diamond-like carbon (DLC) external coating provides an additional surface protection option, making it suitable for demanding thermal imaging and surveillance applications."
                 },
@@ -586,8 +596,8 @@
                   "code": "30–300 mm LWIR",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_1-5.jpg",
-                    "img/assets/articlePortfolioDetails/item_2-1.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_12.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_13.jpeg"
                   ],
                   "description": "The LWIR Continuous Zoom Lens (30–300 mm) is a high-performance thermal imaging optical solution designed for long-range surveillance and monitoring applications. Featuring a motorized focus mechanism and a 30–300 mm focal-length range with 10× continuous optical zoom, it provides flexible magnification for observing targets at varying distances. Its F-number ranges from F/0.8 at 30 mm to F/1.3 at 300 mm, supporting effective infrared imaging across the zoom range. Operating within the 8–12 μm long-wave infrared spectral range, the lens is designed for integration into advanced thermal imaging systems. The supplied mechanical drawing provides additional dimensional details for mechanical integration and verification."
                 }
