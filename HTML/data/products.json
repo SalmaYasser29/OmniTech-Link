@@ -614,8 +614,8 @@
                   "code": "OTL- HP TC121023",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_2-1.jpg",
-                    "img/assets/articlePortfolioDetails/item_2-2.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_14.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_15.jpeg"
                   ],
                   "description": "The OTL-HP TC121023 10× Zoom Thermal Module is an advanced uncooled thermal imaging solution developed using modern infrared detector technology, optical systems, and digital image-processing algorithms. It features a high-resolution 1280 × 1024 vanadium oxide (VOx) detector with a 12 μm pixel pitch, operating in the 8–14 μm long-wave infrared spectral band. With a NETD of 45 mK, it delivers detailed thermal images with enhanced sensitivity, even in challenging weather conditions such as fog, rain, and snow. Its advanced WZ non-uniformity correction technology improves image uniformity and dynamic range, while SDE digital image processing reduces image noise and supports 16 pseudo-color display modes. The module also provides network output, SDK support, and ONVIF protocol compatibility for system integration and customer development. Additional features include thermal camera life-index recording, wide-range power input, and convenient connectivity and operation. It is suitable for remote observation, fire prevention, security surveillance, critical-area protection, law enforcement, scientific research, and other civil applications."
                 },
@@ -625,8 +625,8 @@
                   "code": "High-Resolution Uncooled LWIR Thermal Imaging CONTINUOUS ZOOM NETWORK THERMAL CAMERA MODULE",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_2-2.jpg",
-                    "img/assets/articlePortfolioDetails/item_2-3.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_16.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_17.jpeg"
                   ],
                   "description": "The 1280 × 1024 10× Zoom Thermal Camera Module is a high-performance long-range thermal imaging solution designed for advanced surveillance, observation, and network-based security systems. It features a high-sensitivity 12 μm vanadium oxide (VOx) uncooled detector combined with a 23–230 mm continuous zoom lens, providing 10× optical zoom and an F0.95–F1.5 aperture. Its horizontal field of view ranges from 36.9° to 3.82°, with continuous autofocus for flexible target observation. An advanced thermal ASIC with AI image processing incorporates 2DNR, 3DNR, SNC, FPNC, EE, DRC, and AGC algorithms to enhance image clarity and quality. Intelligent analytics support perimeter intrusion detection, abnormal behavior analysis, and fire detection with alarms. Adaptive parfocal technology compensates for thermal drift across the operating temperature range, helping maintain focus during changing environmental conditions. For system integration, the module supports VISCA and Pelco protocols, ONVIF, HTTP CGI, and Ethernet, CVBS, USB, and SDI video outputs. Under the specified reference conditions, its detection ranges reach up to 1.7 km for flames, 9.6 km for humans, and 29.4 km for vehicles or small vessels."
                 },
@@ -636,8 +636,8 @@
                   "code": "Uncooled LWIR Thermal Imaging – CONTINUOUS ZOOM NETWORK THERMAL CAMERA MODULE",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_2-3.jpg",
-                    "img/assets/articlePortfolioDetails/item_2-4.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_18.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_19.jpeg"
                   ],
                   "description": "The 640 × 512 10× Zoom Thermal Camera Module is an advanced long-range thermal imaging solution designed for surveillance, remote observation, and network-based security applications. It features a high-sensitivity 12 μm vanadium oxide (VOx) uncooled detector paired with a 23–230 mm continuous zoom lens, delivering 10× optical zoom and an F0.95–F1.5 aperture. With a horizontal field of view ranging from 18.9° to 1.91° and continuous autofocus, it provides flexible observation across different target distances. An advanced thermal ASIC with AI image processing incorporates 2DNR, 3DNR, SNC, FPNC, EE, DRC, and AGC algorithms to enhance image clarity and quality. Its intelligent analytics support perimeter intrusion detection, abnormal behavior analysis, and fire detection with alarms. Adaptive parfocal technology compensates for thermal drift across the operating temperature range, helping maintain focus under changing environmental conditions. The module supports VISCA and Pelco protocols, ONVIF, HTTP CGI, and Ethernet, CVBS, USB, and SDI video outputs for convenient system integration. Under the specified reference conditions, its detection ranges reach up to 1.6 km for flames, 9.6 km for humans, and 29.3 km for vehicles or small vessels."
                 },
@@ -647,8 +647,8 @@
                   "code": "OTL-TC6300-75",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_2-4.jpg",
-                    "img/assets/articlePortfolioDetails/item_2-5.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_20.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_21.jpeg"
                   ],
                   "description": "The OTL-TC6300-75 IP Thermal Module is an advanced uncooled infrared imaging solution designed for remote observation, surveillance, and network-based security applications. It features a 640 × 512 vanadium oxide (VOx) detector array operating in the 8–14 μm long-wave infrared spectral band, delivering reliable thermal imaging in challenging environmental conditions, including dust, fog, rain, and darkness. With a NETD of 35 mK, it provides enhanced thermal sensitivity and image detail, even in foggy, rainy, and snowy weather. Its advanced WZ non-uniformity correction technology improves image uniformity and dynamic range, while SDE digital image processing reduces image noise and supports 16 pseudo-color display modes. Integrated network encoding and network-port output enable remote video transmission and system connectivity. The module also supports SDK development and ONVIF protocol integration, along with a thermal camera life-index recording function. It is suitable for fire prevention, security surveillance, critical-area protection, law enforcement, scientific research, and other remote monitoring applications."
                 },
@@ -658,8 +658,9 @@
                   "code": "OTL- VS SCM61505NR",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_3-1.jpg",
-                    "img/assets/articlePortfolioDetails/item_3-2.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_22.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_23.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_24.jpeg"
                   ],
                   "description": "The VS-SCM61505NR Network Thermal Camera Module is a long-range thermal imaging solution designed for remote surveillance, perimeter protection, and security monitoring. It features a 640 × 512 vanadium oxide (VOx) uncooled infrared sensor paired with a 30–150 mm motorized zoom lens, providing flexible magnification and precise observation of distant targets. According to the source's reference detection specifications, the module can detect flames at approximately 1 km, people at 6 km, and vehicles or small boats at 19 km. The detailed DRI reference table lists corresponding detection distances of 1,083 m, 6,250 m, and 19,167 m, respectively. Actual detection performance may vary depending on environmental conditions and operating circumstances."
                 },
@@ -669,8 +670,9 @@
                   "code": "OTL- VS SCMA1505NR",
                   "thumbnail": "img/assets/products/lrss/img-6.jpeg",
                   "images": [
-                    "img/assets/articlePortfolioDetails/item_3-3.jpg",
-                    "img/assets/articlePortfolioDetails/item_3-4.jpg"
+                    "img/assets/items/lrss/uncooled-thermal-products/img_25.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_26.jpeg",
+                    "img/assets/items/lrss/uncooled-thermal-products/img_27.jpeg"
                   ],
                   "description": "The VS-SCMA1505NR Network Thermal Camera Module is a high-resolution thermal imaging solution designed for long-range surveillance, remote observation, and security monitoring. It features a 1280 × 1024 vanadium oxide (VOx) uncooled infrared sensor paired with a 30–150 mm motorized zoom lens, enabling flexible magnification and detailed observation of distant targets. According to the source specifications, the module offers reference detection ranges of approximately 1 km for flames, 6 km for people, and 19 km for vehicles or small boats. The detailed DRI table specifies corresponding detection distances of 1,083 m, 6,250 m, and 19,167 m, respectively. These values are provided for reference, as actual detection performance may vary depending on environmental conditions and operating circumstances."
                 }
@@ -689,8 +691,8 @@
               "code": "OTL- HP VC2075",
               "thumbnail": "img/assets/products/lrss/img-7.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-1.jpg",
-                "img/assets/articlePortfolioDetails/item_4-2.jpg"
+                "img/assets/items/lrss/visible-camera-module/img_1.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_2.jpeg"
               ],
               "description": "The OTL-HP VC2075 HD Visible-Light Telephoto Camera is a high-performance, long-range surveillance solution designed for monitoring remote and challenging environments. Featuring a 1/1.8-inch CMOS sensor with 2MP Full HD resolution (1920 × 1080), it combines a large-aperture lens with an ultra-long telephoto zoom range of 12.5–750 mm for detailed observation over extended distances. Its precision motorized zoom and autofocus system, together with dual optical and electronic fog removal, enhances image clarity in low-visibility conditions. Advanced image processing features, including wide dynamic range, backlight compensation, digital noise reduction, electronic image stabilization, and TCS temperature compensation, ensure reliable imaging across changing environmental conditions. With intelligent video analytics for intrusion detection, boundary crossing, unattended objects, loitering, and abnormal crowd movement, alongside H.265/H.264/MJPEG compression and support for ONVIF, GB28181, RTSP, and other network protocols, it provides a comprehensive surveillance solution for coastal security, military facilities, railways, forests, oilfields, rivers, and highways."
             },
@@ -700,19 +702,35 @@
               "code": "2025H2",
               "thumbnail": "img/assets/products/lrss/img-7.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-2.jpg",
-                "img/assets/articlePortfolioDetails/item_4-3.jpg"
+                "img/assets/items/lrss/visible-camera-module/img_3.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_4.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_5.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_6.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_7.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_8.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_9.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_10.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_11.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_12.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_13.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_14.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_15.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_16.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_17.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_18.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_19.jpeg"
               ],
               "description": "The Camera Modules & Accessories Product Portfolio (2025 H2) is a comprehensive, editable catalog showcasing a wide range of advanced imaging technologies and supporting components. It covers visible-light zoom cameras, uncooled and cooled thermal imaging modules, SWIR camera modules, laser IR illuminators, laser rangefinders, and camera expansion boards. The portfolio highlights key capabilities such as high-resolution imaging from 2MP to 8MP, long-range optical zoom up to 1200 mm, electronic and optical image stabilization, digital and optical defogging, intelligent analytics, and multiple network and digital interfaces. It also provides an overview of the visible, NIR, SWIR, MWIR, and LWIR spectral ranges, with model-specific specifications and configurations organized for easy comparison and product selection."
             },
             {
               "id": "lrss-vcm-3",
               "name": "OTL-V4M52775-OE 4MP 52X ZOOM AI ISP CAMERA MODULE",
-              "code": "Long-range imaging performance in a compact camera module",
+              "code": "OTL-V4M52775-OE",
               "thumbnail": "img/assets/products/lrss/img-7.jpeg",
               "images": [
-                "img/assets/articlePortfolioDetails/item_4-3.jpg",
-                "img/assets/articlePortfolioDetails/item_4-4.jpg"
+                "img/assets/items/lrss/visible-camera-module/img_28.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_29.jpeg",
+                "img/assets/items/lrss/visible-camera-module/img_30.jpeg"
               ],
               "description": "The 4MP Sony STARVIS 52× Optical Zoom Camera Module is a high-performance imaging solution designed for integration into heavy-duty PTZ surveillance systems. Featuring a 1/1.8-inch 4MP Sony STARVIS progressive-scan CMOS sensor powered by Vmage AI ISP image processing, it delivers enhanced image quality and detailed long-range observation. Its 15–775 mm motorized lens provides 52× optical zoom, complemented by 16× digital zoom for flexible target monitoring. Advanced imaging features, including optical defog, heat haze reduction, electronic image stabilization, and temperature-compensated lens control, help maintain image clarity under challenging environmental conditions. With dual network and MIPI output interfaces and a precision stepper motor drive rated for up to one million operations, it offers reliable performance and flexible integration into advanced PTZ camera systems."
             }
